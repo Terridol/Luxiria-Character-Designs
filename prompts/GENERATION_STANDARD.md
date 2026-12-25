@@ -1,0 +1,5 @@
+# Generation standards
+Every prompt and artwork record must identify the character, selected scene, source evidence IDs, canon attributes, approved interpretations and unresolved details. Respect character identity, explicit age, body proportions, clothing, environment, emotional state and narrative circumstances. Do not silently substitute conflicting garments, events or physical features. Use approved references only as subordinate visual guidance.
+Mature source facts remain canon regardless of generation capabilities. Where a system cannot reproduce explicit material, document the limitation and source locator, and label the resulting adaptation accordingly. Never claim unrestricted generation or full canon fidelity for a constrained adaptation.
+## Validation
+Before generation, check the relevant original evidence and identify unsupported details. After generation, compare against the evidence and record discrepancies, status (candidate / approved / rejected), revision and user approval. Never overwrite the original sourcebooks or treat an image as textual evidence.
