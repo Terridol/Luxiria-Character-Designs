@@ -1,5 +1,5 @@
 # Canon evidence register — v0.4
-All rows below were checked against the supplied original editions. PDF pages are physical 1-based page numbers; B1–4 use the single boxed PDF. WC = Wicked Captor EPUB; WM = Wicked Mate PDF; R = Rescued by the Luxirian. See [chapter map](CHAPTER_MAP.md) and [binary manifest](SHA256SUMS). E = explicit text; I = contextual inference; U = unresolved; P = project design choice. Summaries are paraphrases, not quotations, unless specifically marked by quotation marks. Where the scene contains explicit sexual detail, the locator points to the intact passage without repeating graphic detail; absence of a graphic quotation is not a claim the event did not occur.
+All rows below were checked against the supplied original editions. PDF pages are physical 1-based page numbers; B1–4 use the single boxed PDF. WC = Wicked Captor EPUB; WM = Wicked Mate PDF; R = Rescued by the Luxirian. See [source index](INDEX.md), [chapter map](CHAPTER_MAP.md), and [binary manifest](SHA256SUMS). E = explicit text; I = contextual inference; U = unresolved; P = project design choice. Summaries are paraphrases, not quotations, unless specifically marked by quotation marks. Where the scene contains explicit sexual detail, the locator points to the intact passage without repeating graphic detail; absence of a graphic quotation is not a claim the event did not occur. This register is selective; [narrative context](../research/NARRATIVE_CONTEXT.md) describes its role, and the original editions govern all unindexed passages.
 
 ## Age and identities
 | ID | Source locator | Evidence and application | Class |
@@ -56,7 +56,7 @@ All rows below were checked against the supplied original editions. PDF pages ar
 | ID | Source locator | Evidence and application | Class |
 |---|---|---|---|
 | LA-01 | B4 ch1 p448; B6 ch3 pp22–23, ch5 pp37–39 | Thick auburn/red hair down back, fair/porcelain skin prone to sunburn, blue eyes. | E |
-| LA-02 | B6 ch9 p78; ch17 p127 | Blue eyes have green flecks; Crystal is curvier than Lainey (relative, not numeric size). Freckles not confirmed by a literal search of this book. | E/U |
+| LA-02 | B6 ch10 p78; ch17 p127 | Blue eyes have green flecks; Crystal is curvier than Lainey (relative, not numeric size). Freckles not confirmed by a literal search of this book. | E/U |
 | LA-03 | B6 ch4 p27, ch11 p82, ch27 p197 | Grief for Nadine and family/relationship wounds are character context; not a generic angry persona. | E |
 | LA-04 | B6 ch17 pp126–127 | Emerald and cobalt dresses for Lainey, peach and sky blue for Crystal. Airy silk-like material, Grecian comparison, cinched straps and clasps described on adjacent peach dress; Lainey selects cobalt, bilateral slits to mid-thigh. Don't universalize every fastening detail. | E |
 | LA-05 | B6 ch18 pp132–135 | Same deep blue dress in hovercraft; fabric moves in wind, red hair contrast, supplies loaded; she realizes destination is Troxva and objects. | E |
@@ -80,7 +80,7 @@ All rows below were checked against the supplied original editions. PDF pages ar
 | ER-03 | B8 ch9 pp53–57 | She wears own thin tunic; foot injury from earlier incident, damp from washing, appropriate continuity for later storm. | E |
 | ER-04 | B8 ch11 pp68–73 | Downpour floods base, blue-tipped mountain visible; Jaxor attacked by kekevir, Erin enters rain and helps wounded man into cave. | E |
 | ER-05 | B8 ch12 pp74–81 | Wet tangled hair, stitches wounds using available thread/needle, retrieves clean tunics from storage chests in flooded base, shelters them under own soaked shirt, makes bandage. Selected instant: hurrying back with supplies (p80); no later borrowed garment. | E |
-| ER-06 | B8 ch21 p144; ch34 pp214–217; ch39–42 pp249–260 | Caretaking background; later imprisonment and trafficking threats; not a willing excursion or carefree romance. | E |
+| ER-06 | B8 ch21 p144; ch34 pp214–217; ch40–42 pp249–260 | Caretaking background; later imprisonment and trafficking threats; not a willing excursion or carefree romance. | E |
 
 ## Lyra
 | ID | Source locator | Evidence and application | Class |

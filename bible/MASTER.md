@@ -28,7 +28,7 @@ Use contrast between tactile material and advanced integrated systems: stone/mou
 ## Technology, social and ritual context
 - Com devices, panels, hovercraft, language implants, holographic combat simulation, concealed doors, heating/household technology are verified (W-10, W-13).
 - Prime Leader, ambassadors, warriors, warrior training symbols, Trials and honor traditions are part of social structure; named individuals can behave differently from cultural norms (W-04, W-17).
-- Fated-mate Instinct, ravraxia/blood-bond ceremonial practices, reproductive crisis and cross-species relationships are canon (W-14). Trafficking, captivity, coerced relocation, assault attempts, pregnancy, grief, illness, adult intimacy and violence are part of the narrative. Cite the exact source passage for graphic details rather than changing their meaning; a single portrait adaptation is not the complete event.
+- Fated-mate Instinct, ravraxia/blood-bond ceremonial practices, reproductive crisis and cross-species relationships are canon (W-14). Trafficking, captivity, coerced relocation, assault attempts, pregnancy, grief, illness, adult intimacy and violence are part of the narrative. Cite the exact source passage for graphic details rather than changing their meaning; a single portrait adaptation is not the complete event. See [narrative context and adaptation scope](../research/NARRATIVE_CONTEXT.md) and [original source library](../sources/INDEX.md).
 - The language is contextual; do not invent a complete alphabet or translations beyond text. Examples in the verified scenes: Tev (yes), Nix (no), luxiva (mate/address), ravraxia (mating ceremony), Rillirax (sacred pool), Coms (communication systems). Use original spellings.
 
 ## Wardrobe and generations

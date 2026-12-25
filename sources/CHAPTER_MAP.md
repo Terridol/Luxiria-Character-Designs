@@ -1,6 +1,6 @@
 # Primary edition chapter map
 
-Page numbers are 1-based physical PDF pages, not publisher pagination. For B1–4, numbering is continuous across the boxed PDF. The ranges locate narrative text, including epilogue; non-narrative back matter is excluded. EPUB locators are internal XHTML files. Indexing a chapter does not assert a line-by-line manual review.
+Page numbers are 1-based physical PDF pages, not publisher pagination. For B1–4, numbering is continuous across the boxed PDF. The ranges locate narrative text, including epilogue; non-narrative back matter is excluded. EPUB locators are internal XHTML files. Indexing a chapter does not assert a line-by-line manual review. See the [original source library](INDEX.md) for direct links to all eight editions.
 
 | ID | Title | File | Chapters |
 |---|---|---|---|
@@ -18,7 +18,7 @@ Page numbers are 1-based physical PDF pages, not publisher pagination. For B1–
 
 ## Physical chapter start pages
 
-Each chapter number maps to its opening-page locator. End page is next start minus one; epilogue end is specified above in audit scope.
+Each chapter number maps to its opening-page locator. End page is the next start minus one; the epilogue end is recorded for each work. This is a navigation index, not a text excerpt.
 
 ### B1 — The Alien’s Prize
 
@@ -363,4 +363,4 @@ Each chapter number maps to its opening-page locator. End page is next start min
 
 ## Verification
 
-Total: 275 numbered narrative chapters and 11 epilogues. Physical PDFs: 118, 627, 174, 230, 290, 332 and 149 pages (1,920 total). EPUB opens successfully as a ZIP and narrative XHTML parses as XML.
+Total: 275 numbered narrative chapters and 11 epilogues. Physical PDFs: 118, 627, 174, 230, 290, 332 and 149 pages (1,920 total). EPUB opens successfully as a ZIP and narrative XHTML parses as XML. At v0.6 all 286 headings were independently rechecked against freshly extracted PDFs and the EPUB; no mismatches.

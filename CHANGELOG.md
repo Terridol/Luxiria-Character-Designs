@@ -1,4 +1,10 @@
 # Changelog
+## v0.6 — Repository-wide documentation and canon preservation review (2026-12-24)
+- Inspected all 41 prior text/support files by verified Git blob identity; cross-checked evidence references, local links, chapter map, and all artwork tables; independently rehashed the 88 available Library originals and verified all 89 paths.
+- Recomputed all source hashes and checked all 11 reachable pre-review commit trees; eight originals identical across committed history, including all erotic and adult passages. Independently rechecked 286 chapter/epilogue headings.
+- Added direct source library index, mature narrative context and repository-wide file review. Clarified that source preservation is complete while design documentation is selective; corrected locator/scene inconsistencies without altering originals.
+- No changes to sourcebooks or artwork, no artwork approvals or new generations, no dev branch or hosted workflow.
+
 ## v0.5 — Artwork identity and visual audit (2026-12-24)
 - Downloaded 88 distinct Library images through the authorized connection; actual Git blob hash matched all 89 repository paths.
 - Recorded SHA-256, image dimensions, exact Library IDs and individual visual comparison against v0.4 source evidence.
