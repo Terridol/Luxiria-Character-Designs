@@ -50,5 +50,6 @@ The results are in [Evidence register](../sources/CANON_EVIDENCE.md), [chapter m
 - [x] All nine core profiles, scene choices, wardrobe and species rules checked against primary passages; relevant corrections propagated to portrait specifications.
 - [x] Explicit conflict and unknown register, evidence IDs and reproducible physical PDF/EPUB locators.
 - [ ] Exhaustive paragraph-level or secondary-character annotations (not part of this targeted design evidence pass).
-- [ ] Updated pixel-by-pixel artwork review and byte identity of Library candidates; owner artwork approvals.
+- [x] Separate v0.5 Library byte verification and individual visual preview review of all 89 artwork paths; see [artwork audit](../artwork/AUDIT.md).
+- [ ] Full-resolution forensic image inspection and owner artwork approvals (not part of either completed audit).
 - [ ] Independently verify server-side protection of source files (project policy and byte verification are not equivalent to write-protection enforcement).

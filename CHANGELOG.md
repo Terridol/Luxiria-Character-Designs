@@ -1,4 +1,10 @@
 # Changelog
+## v0.5 — Artwork identity and visual audit (2026-12-24)
+- Downloaded 88 distinct Library images through the authorized connection; actual Git blob hash matched all 89 repository paths.
+- Recorded SHA-256, image dimensions, exact Library IDs and individual visual comparison against v0.4 source evidence.
+- Documented candidates, required revisions, alternate scenes, reference studies and one byte-identical duplicate path.
+- Verified owner Kate moves and included the new Lyra storm image. No other moves, deletions, generations, or approvals. Sourcebooks and artwork unchanged.
+
 ## v0.4 — Primary-source design audit (2026-12-24)
 - Reopened and read-only extracted all eight project-provided sourcebook files, matching existing SHA-256 manifests and baseline Git blob identities.
 - Indexed eleven works, 275 numbered chapters and eleven epilogues.
