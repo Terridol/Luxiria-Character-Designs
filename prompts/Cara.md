@@ -1,0 +1,2 @@
+# Cara — provisional scene prompt
+Adult character portrait at Combat training breakthrough. Determined, practical; physical details unresolved. Handmade linen trousers and gray shirt; altered dark tunic belongs to arrival scene; verify training outfit. Use natural proportions, scene-appropriate expression and environment. Do not invent unresolved physical features or treat prior artwork as canon. Verify Rozun Book 1 ch10 before production; source evidence IDs pending. This is a non-explicit portrait adaptation, not a complete depiction of all narrative events.

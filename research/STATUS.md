@@ -1,0 +1,2 @@
+# Verification status
+Prior conversation export reviewed via retrieved excerpts. Original book binaries and individual artwork pixels were not independently accessible in this session. No verbatim book quotations verified. All imported design leads remain provisional. Required before v1.0: verify each chapter and physical trait; record source excerpts/locators; compute SHA-256; review each image visually; resolve discrepancies; obtain owner artwork approval. No fabricated evidence or approvals.

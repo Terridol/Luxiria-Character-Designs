@@ -1,0 +1,2 @@
+# Cecelia — provisional scene prompt
+Adult character portrait at Health crisis at Rillirax. Physical description unresolved. Thin tunic; fur wrap and lined boots are separate northern-outpost leads. Use natural proportions, scene-appropriate expression and environment. Do not invent unresolved physical features or treat prior artwork as canon. Verify Book 4 ch22 before production; source evidence IDs pending. This is a non-explicit portrait adaptation, not a complete depiction of all narrative events.

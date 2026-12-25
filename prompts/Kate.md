@@ -1,0 +1,2 @@
+# Kate — provisional scene prompt
+Adult character portrait at Watching Vaxa’an during the Trials. Physical description unresolved. Sunrise-peach traditional dress; verify exact scene garment. Use natural proportions, scene-appropriate expression and environment. Do not invent unresolved physical features or treat prior artwork as canon. Verify Book 2 — Trials before production; source evidence IDs pending. This is a non-explicit portrait adaptation, not a complete depiction of all narrative events.

@@ -1,9 +1,7 @@
 # Changelog
+## v0.2 — Provisional design baseline
+- Indexed all eight sourcebooks and 88 artwork files by Git blob identity.
+- Added source integrity checks, provisional species and wardrobe bible, nine profiles and portrait prompts, scene register and audit status.
+- Prior chat findings remain provisional pending original-source verification.
 ## v0.1 — Governance baseline
-- Established main-only documentation workflow.
-- Established immutable sourcebooks and canon authority hierarchy.
-- Defined conditional adult heroine age default.
-- Established evidence preservation, mature canon fidelity and transparent generation limitations.
-- Established prompt traceability and artwork validation.
-- Preserved initial sourcebooks and image archive.
-Pending: actual sourcebook SHA-256 manifest, verified design bible and profiles, scene evidence, image audit and technical enforcement of sourcebook immutability.
+Main-only workflow, immutable sourcebooks, canon hierarchy, conditional age default, evidence and generation standards.
