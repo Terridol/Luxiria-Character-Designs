@@ -1,0 +1,2 @@
+# Beks — provisional scene prompt
+Adult character portrait at Searching for fuel to save Lihvan. Expression should convey urgency and resourcefulness. Borrowed oversized tunic is a separate ch3 lead; verify ch16 garment. Use natural proportions, scene-appropriate expression and environment. Do not invent unresolved physical features or treat prior artwork as canon. Verify Book 3 ch16 before production; source evidence IDs pending. This is a non-explicit portrait adaptation, not a complete depiction of all narrative events.

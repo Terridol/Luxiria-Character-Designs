@@ -1,0 +1,2 @@
+# Taylor — provisional scene prompt
+Adult character portrait at Protesting Vikan’s arrest. Defiant expression. Lightweight mid-thigh tunic is a prior wardrobe lead; verify scene. Use natural proportions, scene-appropriate expression and environment. Do not invent unresolved physical features or treat prior artwork as canon. Verify Book 5 ch20 before production; source evidence IDs pending. This is a non-explicit portrait adaptation, not a complete depiction of all narrative events.

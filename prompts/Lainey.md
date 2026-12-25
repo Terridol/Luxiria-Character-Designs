@@ -1,0 +1,2 @@
+# Lainey — provisional scene prompt
+Adult character portrait at Confronting Kirov aboard hovercraft. Physical description unresolved. Cobalt dress with bilateral slits is a prior wardrobe lead; verify scene. Use natural proportions, scene-appropriate expression and environment. Do not invent unresolved physical features or treat prior artwork as canon. Verify Book 6 ch18 before production; source evidence IDs pending. This is a non-explicit portrait adaptation, not a complete depiction of all narrative events.
