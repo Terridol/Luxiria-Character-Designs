@@ -1,2 +1,12 @@
-# Cara — provisional scene prompt
-Adult character portrait at Combat training breakthrough. Determined, practical; physical details unresolved. Handmade linen trousers and gray shirt; altered dark tunic belongs to arrival scene; verify training outfit. Use natural proportions, scene-appropriate expression and environment. Do not invent unresolved physical features or treat prior artwork as canon. Verify Rozun Book 1 ch10 before production; source evidence IDs pending. This is a non-explicit portrait adaptation, not a complete depiction of all narrative events.
+# Cara Call — source-checked portrait specification
+Selected source instant: WC ch10 part0014: shipside sparring breakthrough, exertion and sweat, handmade soft linen trousers and gray shirt with earlier black cloth bandeau underlayer. Dim weapons-lined training room. (CA-03–04)
+
+Evidence IDs: CA-01, CA-02, CA-03, CA-04, CA-05, CA-06, A-06. Review [profile](../characters/Cara/PROFILE.md) and [evidence register](../sources/CANON_EVIDENCE.md) before rendering.
+
+## Portrait adaptation
+Adult Cara, golden hair around shoulders, brown eyes, small upturned nose, small physically recovering build, determined and fatigued. Practical handmade soft linen trousers and a gray training shirt, no armor. Dim spacecraft training room with practice equipment and weapons on walls, sparring breakthrough against towering Devix. Her old outer right thigh scar is beneath trousers. Focus on skill and effort.
+
+## Validation and limitations
+No exact body measurements, height or current age. Scar may be covered by trousers; do not force exposure. No armored battlefield, later healthy silhouette, or Rozun restaurant in this scene.
+
+This is a single non-explicit narrative instant, not a complete reenactment of the chapter. Any later intimate events, graphic descriptions, violence or other mature details remain canon in the original source, with locations in the evidence register. Do not claim unrestricted reproduction or treat an artistic choice as a source fact. Apply [generation standard](GENERATION_STANDARD.md); approval must follow a separate visual comparison.

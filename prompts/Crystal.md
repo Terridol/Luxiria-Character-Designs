@@ -1,2 +1,12 @@
-# Crystal — provisional scene prompt
-Adult character portrait at Wilderness storm. Shoulder-length golden-blonde hair, green eyes, fair skin, full hourglass build, sculpted cheekbones and full lips. Lightweight tunic with torn hem; pale gray is interpretation. Do not use epilogue silver dress. Use natural proportions, scene-appropriate expression and environment. Do not invent unresolved physical features or treat prior artwork as canon. Verify Book 7 ch13 before production; source evidence IDs pending. This is a non-explicit portrait adaptation, not a complete depiction of all narrative events.
+# Crystal Lee — source-checked portrait specification
+Selected source instant: B7 ch13 p94: after morning redressing, thin soaked own tunic beneath Cruxan’s thick durable black long-sleeved wet shirt. Light rain following violent night, mossy rock overhang, fatigue and cold. (CR-03–05)
+
+Evidence IDs: CR-01, CR-02, CR-03, CR-04, CR-05, CR-06, A-02. Review [profile](../characters/Crystal/PROFILE.md) and [evidence register](../sources/CANON_EVIDENCE.md) before rendering.
+
+## Portrait adaptation
+Adult Crystal with shoulder-length golden-blonde hair plastered by rain, green eyes and pale cheeks; curvier build. Under rocky shelter after a terrible night, fully redressed in her thin wet inner tunic and Cruxan’s oversized thick black long-sleeved outer shirt, both saturated. Morning drizzle, sodden moss and extinguished campfire; cold, weary, wary but determined.
+
+## Validation and limitations
+Ch12 is the severe night storm, Ch13 the drizzle. No verified torn pale-gray single tunic in selected instant. Avoid extrapolating later blue dress or later facial weight loss. (CR-07)
+
+This is a single non-explicit narrative instant, not a complete reenactment of the chapter. Any later intimate events, graphic descriptions, violence or other mature details remain canon in the original source, with locations in the evidence register. Do not claim unrestricted reproduction or treat an artistic choice as a source fact. Apply [generation standard](GENERATION_STANDARD.md); approval must follow a separate visual comparison.
