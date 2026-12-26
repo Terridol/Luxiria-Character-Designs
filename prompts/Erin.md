@@ -1,5 +1,5 @@
-# Erin — source-checked portrait specification
-Selected source instant: B8 ch12 p80: hurrying across flooded base carrying dry replacement tunics sheltered beneath own soaked tunic, to make bandages for Jaxor. Wet tangled hair; earlier foot wound (ER-03–05).
+# Erin — source-checked portrait specification (v0.7)
+Selected source instant: B8 ch12: hurrying across flooded base carrying dry replacement tunics sheltered beneath own soaked tunic, to make bandages for Jaxor. Wet tangled hair; earlier foot wound (ER-03–05).
 
 Evidence IDs: ER-01, ER-02, ER-03, ER-04, ER-05, A-02. Review [profile](../characters/Erin/PROFILE.md) and [evidence register](../sources/CANON_EVIDENCE.md) before rendering.
 

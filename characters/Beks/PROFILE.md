@@ -1,5 +1,5 @@
 # Beks Bridgett — primary-source design profile
-Status: source-checked core evidence v0.4; unresolved details listed explicitly. Artwork and artistic interpretations remain separate.
+Status: source-checked core evidence v0.7; unresolved details listed explicitly. Artwork and artistic interpretations remain separate.
 Primary works: B3 The Alien’s Lover; B7 The Alien’s Seduction (conflict).
 
 ## Age
@@ -12,7 +12,7 @@ Small frame, pale complexion, golden/blonde hair, brown eyes, full lips and roun
 Resourceful and expressive; rescued from an attempted assault, later struggles to keep ill Lihvan alive. Urgency and survival motivation, not fashion posing. (BK-04–06)
 
 ## Selected portrait moment
-B3 ch16 p402: black vine forest on Jalun, after she tears the shirt hem to absorb fluid from clay-like creature. Handmade shoes and Lihvan’s dagger. Earlier borrowed tunic is knee-length with elbow sleeves, but current color/fit continuity not established.
+B3 ch16: black vine forest on Jalun, after she tears the shirt hem to absorb fluid from clay-like creature. Handmade shoes and Lihvan’s dagger. Earlier borrowed tunic is knee-length with elbow sleeves, but current color/fit continuity not established.
 
 ## Unresolved / conflict / adaptation notes
 Do not infer a specific blonde hue, hair length or body measurements. The predator appears later and a second tear is used for wound care; don’t combine with initial fuel collection. (BK-05–06)

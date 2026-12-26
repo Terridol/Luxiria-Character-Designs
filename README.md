@@ -2,11 +2,11 @@
 Canon-grounded visual design documentation for Warriors of Luxiria and related works. Documentation-only; main branch, no dev branch or hosted build workflow.
 
 ## Start here
-- [Complete original source library](sources/INDEX.md): direct links to the eight immutable, unabridged project files.
+- [Complete original source library](sources/INDEX.md): direct links to the eleven immutable EPUB editions.
 - [Repository-wide review](research/REPOSITORY_REVIEW.md) and [mature narrative context](research/NARRATIVE_CONTEXT.md).
-- [Sourcebook audit](research/SOURCEBOOK_AUDIT.md): all eight supplied files / eleven narrative works, corrections and open questions.
+- [Current edition re-audit](research/EDITION_REAUDIT.md): eleven EPUBs / eleven narrative works; [historical design audit](research/SOURCEBOOK_AUDIT.md).
 - [Canon evidence register](sources/CANON_EVIDENCE.md): primary evidence IDs and precise locators.
-- [Chapter map](sources/CHAPTER_MAP.md): 275 chapters and eleven epilogues.
+- [Chapter map](sources/CHAPTER_MAP.md): 275 chapters, eleven regular epilogues and one bonus epilogue.
 - [Master design bible](bible/MASTER.md) and [wardrobe bible](bible/WARDROBE.md).
 - [Scene register](scenes/INDEX.md): selected dramatic portrait moments.
 - [Artwork audit](artwork/AUDIT.md), [individual visual findings](artwork/VISUAL_REVIEW.md), and [Library byte reconciliation](artwork/LIBRARY_RECONCILIATION.md).
@@ -25,4 +25,4 @@ Canon-grounded visual design documentation for Warriors of Luxiria and related w
 - [CHANGELOG.md](CHANGELOG.md) — revision history.
 
 ## Status
-v0.6: repository-wide documentation review and source history integrity completed; sourcebook design audit completed, all source files verified byte-for-byte against existing manifest, and all 89 artwork paths matched to Library originals and individually reviewed at preview scale. All nine profiles, scene record, portrait specifications and bible updated. Full-resolution forensic review, future artwork revisions, owner approvals and unresolved source facts remain distinct from the completed audits. The originals remain byte-for-byte intact throughout the reviewed committed history, including all erotic and adult source material. Derivative design evidence and portrait specifications are selective, source-linked adaptations rather than full reproductions. The [verification status](research/STATUS.md) distinguishes completed checks from unresolved items.
+v0.7: owner-authorized EPUB edition migration independently verified. All eleven current sourcebooks were retrieved by exact Git blob identity and locked to a new SHA-256 manifest. The chapter map, 78 existing evidence records, profiles, portrait specifications and scene citations are migrated to EPUB chapter references. See [edition re-audit](research/EDITION_REAUDIT.md) for comparison findings and limitations. The prior 89-path artwork audit remains unchanged; owner approvals and full-resolution review remain open.

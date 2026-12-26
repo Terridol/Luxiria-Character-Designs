@@ -1,5 +1,5 @@
 # Crystal Lee — primary-source design profile
-Status: source-checked core evidence v0.4; unresolved details listed explicitly. Artwork and artistic interpretations remain separate.
+Status: source-checked core evidence v0.7; unresolved details listed explicitly. Artwork and artistic interpretations remain separate.
 Primary works: B7 The Alien’s Seduction; B6 relative fit.
 
 ## Age
@@ -12,7 +12,7 @@ Golden hair around shoulders, green eyes, pale complexion; curvier and larger wa
 Abduction with Erin; rescued by Cruxan, tries to locate Erin; prior abuse by Leo informs fear and boundaries during storm exposure. (CR-04–06)
 
 ## Selected portrait moment
-B7 ch13 p94: after morning redressing, thin soaked own tunic beneath Cruxan’s thick durable black long-sleeved wet shirt. Light rain following violent night, mossy rock overhang, fatigue and cold. (CR-03–05)
+B7 ch13: after morning redressing, thin soaked own tunic beneath Cruxan’s thick durable black long-sleeved wet shirt. Light rain following violent night, mossy rock overhang, fatigue and cold. (CR-03–05)
 
 ## Unresolved / conflict / adaptation notes
 Ch12 is the severe night storm, Ch13 the drizzle. No verified torn pale-gray single tunic in selected instant. Avoid extrapolating later blue dress or later facial weight loss. (CR-07)

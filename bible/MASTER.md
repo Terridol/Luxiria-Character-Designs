@@ -1,4 +1,4 @@
-# Luxirian visual design bible — source-checked v0.4
+# Luxirian visual design bible — source-checked v0.7
 Primary source evidence: [Canon evidence register](../sources/CANON_EVIDENCE.md). All designs subordinate to the original books. This is a design synthesis, not an authorial style guide.
 
 ## Species
@@ -14,7 +14,7 @@ Use contrast between tactile material and advanced integrated systems: stone/mou
 ## Built environments and ecology
 | Location | Source-established characteristics | Design constraint |
 |---|---|---|
-| Pit / fighting planet | Open stone arena, twin suns, red rock; cages and alien traffickers (B1 pp11–18; W-11) | Distinct from Golden City; no Luxirian civilian culture back-projected onto captors. |
+| Pit / fighting planet | Open stone arena, twin suns, red rock; cages and alien traffickers (B1 ch1–2; W-11) | Distinct from Golden City; no Luxirian civilian culture back-projected onto captors. |
 | Golden City | Black sand, mountain terraces, domed dwellings, hidden sliding doors with integrated tech, sunken fire pits/pools, cave amphitheater with blue lamps (W-10, W-11, K-05) | Architecture is site-specific; no Earth skyline or generic castle. |
 | Velraxa / Rillirax | Cold northern journey; sacred humid cavern and silver vines (W-12, CE-03–06) | Separate cold outpost garments from warm sacred cave. |
 | Lopixa / border | Cliff-side stairs, outpost and imposing interior command space, border guard uniforms (T-05–06, W-11) | Distinguish border escort scene from interior confrontation. |

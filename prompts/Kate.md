@@ -1,5 +1,5 @@
-# Kate Harper — source-checked portrait specification
-Selected source instant: B2 ch10 pp233–235, raised dais inside Golden City mountain amphitheater. Bronze dress with waist let out; many spectators, floating blue light, Vaxa’an about to be challenged. (K-04–05)
+# Kate Harper — source-checked portrait specification (v0.7)
+Selected source instant: B2 ch10, raised dais inside Golden City mountain amphitheater. Bronze dress with waist let out; many spectators, floating blue light, Vaxa’an about to be challenged. (K-04–05)
 
 Evidence IDs: K-01, K-02, K-04, K-05, A-01. Review [profile](../characters/Kate/PROFILE.md) and [evidence register](../sources/CANON_EVIDENCE.md) before rendering.
 

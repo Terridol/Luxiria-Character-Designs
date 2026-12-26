@@ -1,4 +1,4 @@
-# Cara Call — source-checked portrait specification
+# Cara Call — source-checked portrait specification (v0.7)
 Selected source instant: WC ch10 part0014: shipside sparring breakthrough, exertion and sweat, handmade soft linen trousers and gray shirt with earlier black cloth bandeau underlayer. Dim weapons-lined training room. (CA-03–04)
 
 Evidence IDs: CA-01, CA-02, CA-03, CA-04, CA-05, CA-06, A-06. Review [profile](../characters/Cara/PROFILE.md) and [evidence register](../sources/CANON_EVIDENCE.md) before rendering.

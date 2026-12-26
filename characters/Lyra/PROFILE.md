@@ -1,5 +1,5 @@
 # Lyra Kye — primary-source design profile
-Status: source-checked core evidence v0.4; unresolved details listed explicitly. Artwork and artistic interpretations remain separate.
+Status: source-checked core evidence v0.7; unresolved details listed explicitly. Artwork and artistic interpretations remain separate.
 Primary works: Rescued by the Luxirian.
 
 ## Age
@@ -12,7 +12,7 @@ Warm complexion with nose freckles, round cheeks, plump pink lips, hazel (brown/
 Independent, resourceful, compassionate; crash lands on Ullima, helps Droxan with work, plans a family and develops relationship. Storm conversation is separate from later intimacy. (LY-03–05)
 
 ## Selected portrait moment
-R ch10 pp54–56: sheltered on cushions in sunken living room, rain streaming down domed windows, fire pit and wine, evening. White thin summer tunic above knees is verified Ch6; Ch9 stains and Ch10 continuity are noted but exact stain state unresolved.
+R ch10: sheltered on cushions in sunken living room, rain streaming down domed windows, fire pit and wine, evening. White thin summer tunic above knees is verified Ch6; Ch9 stains and Ch10 continuity are noted but exact stain state unresolved.
 
 ## Unresolved / conflict / adaptation notes
 Do not turn her into a slim/tall model; no numeric height or exact hair length. Not red bikini in storm scene, not outdoors, not soaked. Later undress not part of selected instant.

@@ -1,5 +1,5 @@
 # Repository-wide documentation review — v0.6
-Date: 2026-12-24. Reviewed baseline: `976004aff02b7c9d597d158334fa831ef8f84442` (main). Documentation-only work; no dev branch, builds, deployments, Actions or image generations.
+Date: 2026-12-24. Historical review of the retired PDF-era baseline; for current EPUB results see [v0.7 edition re-audit](EDITION_REAUDIT.md). Reviewed baseline: `976004aff02b7c9d597d158334fa831ef8f84442` (main). Documentation-only work; no dev branch, builds, deployments, Actions or image generations.
 
 ## Result
 All 41 pre-review non-binary repository files were retrieved by exact Git blob identity and inspected for content, scope and consistency. Three documentation files added: [source library](../sources/INDEX.md), [narrative context](NARRATIVE_CONTEXT.md), and this review. The resulting repository contains 44 text/support files, eight original source files and 89 artwork paths. All 97 protected source/artwork paths must retain their original blobs during the commit.

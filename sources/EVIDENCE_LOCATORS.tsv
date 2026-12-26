@@ -1,0 +1,79 @@
+evidence_id	legacy_locator	current_epub_chapters	current_internal_members
+A-01	B1 ch1 p12	B1 ch1	B1:text/part0005.html
+A-02	B4 ch1 pp446,449	B4 ch1	B4:text/part0005.html
+A-03	B5 ch11 p77, ch16 p123	B5 ch11, ch16	B5:text/part0015.html; B5:text/part0020.html
+A-04	B6 ch4 p27, ch11 p82	B6 ch4, ch11	B6:text/part0006.html; B6:text/part0013.html
+A-05	B8 ch21 p144	B8 ch21	B8:text/part0023.html
+A-06	R ch8 p42, ch10 p55, ch13 pp75–76; WC ch7 part0011, WM ch1 pp8–14	R ch8, ch10, ch13; WC ch7; WM ch1	R:OEBPS/part0012.xhtml; R:OEBPS/part0014.xhtml; R:OEBPS/part0017.xhtml; WC:OEBPS/Text/part0011.xhtml; WM:text/part0005.html
+A-07	B1 p11; B3 pp293,425; B5 p7; B7 p6; R p30; WM p6	B1 ch1; B3 ch19; B5 ch1; B7 ch1; R ch6; WM ch11, front matter	B1:text/part0005.html; B3:text/part0023.html; B5:text/part0005.html; B7:OEBPS/Text/part0003.xhtml; R:OEBPS/part0010.xhtml; WM:text/part0015.html; WM:text/part0003.html
+K-01	B1 ch1 p12; ch4 pp30,35; B2 ch4 p189	B1 ch1, ch4; B2 ch4	B1:text/part0005.html; B1:text/part0008.html; B2:text/part0008.html
+K-02	B1 ch19 p136; B2 ch15 p267	B1 ch19; B2 ch15	B1:text/part0023.html; B2:text/part0019.html
+K-03	B1 ch13 pp95–97	B1 ch13	B1:text/part0017.html
+K-04	B1 epilogue pp151–154; B2 ch10 pp232–235	B1 epilogue; B2 ch10	B1:text/part0026.html; B2:text/part0014.html
+K-05	B2 ch10–11 pp231–245	B2 ch10–11	B2:text/part0014.html; B2:text/part0015.html
+K-06	B2 ch13 pp250–251	B2 ch13	B2:text/part0017.html
+BK-01	B3 ch2 pp299,302; ch10 p354	B3 ch2, ch10	B3:text/part0006.html; B3:text/part0014.html
+BK-02	B3 ch3 pp304–305; ch4 p315; ch20 p432	B3 ch3–4, ch20	B3:text/part0007.html; B3:text/part0008.html; B3:text/part0024.html
+BK-03	B7 ch23–24 pp178–179,184,187,189,191 (also ch31 pp249,252)	B7 ch23–24, ch31	B7:OEBPS/Text/part0025.xhtml; B7:OEBPS/Text/part0026.xhtml; B7:OEBPS/Text/part0033.xhtml
+BK-04	B3 ch2 pp299–302	B3 ch2	B3:text/part0006.html
+BK-05	B3 ch16 pp401–403	B3 ch16	B3:text/part0020.html
+BK-06	B3 ch16 pp405–406	B3 ch16	B3:text/part0020.html
+CE-01	B4 ch1 pp446–449	B4 ch1	B4:text/part0005.html
+CE-02	B4 ch1 p450; ch3 pp460,464,466; ch8 pp493–494	B4 ch1, ch3, ch8	B4:text/part0005.html; B4:text/part0007.html; B4:text/part0012.html
+CE-03	B4 ch8 p494; ch13 p533; ch15 pp552–553	B4 ch8, ch13, ch15	B4:text/part0012.html; B4:text/part0017.html; B4:text/part0019.html
+CE-04	B4 ch12 pp520–523	B4 ch12	B4:text/part0016.html
+CE-05	B4 ch22 pp602–605	B4 ch22	B4:text/part0026.html
+CE-06	B4 ch22 pp605–609	B4 ch22	B4:text/part0026.html
+T-01	B5 ch2 p14, ch5 p34, ch7 p48	B5 ch2, ch5, ch7	B5:text/part0006.html; B5:text/part0009.html; B5:text/part0011.html
+T-02	B5 ch11 p77; A-03	B5 ch11	B5:text/part0015.html
+T-03	B5 ch7 p46	B5 ch7	B5:text/part0011.html
+T-04	B5 ch18 pp134–136	B5 ch18	B5:text/part0022.html
+T-05	B5 ch20 pp147–149	B5 ch20	B5:text/part0024.html
+T-06	B5 ch20 pp149–151	B5 ch20	B5:text/part0024.html
+LA-01	B4 ch1 p448; B6 ch3 pp22–23, ch5 pp37–39	B4 ch1; B6 ch3, ch5	B4:text/part0005.html; B6:text/part0005.html; B6:text/part0007.html
+LA-02	B6 ch10 p78; ch17 p127	B6 ch10, ch17	B6:text/part0012.html; B6:text/part0019.html
+LA-03	B6 ch4 p27, ch11 p82, ch27 p197	B6 ch4, ch11, ch27	B6:text/part0006.html; B6:text/part0013.html; B6:text/part0029.html
+LA-04	B6 ch17 pp126–127	B6 ch17	B6:text/part0019.html
+LA-05	B6 ch18 pp132–135	B6 ch18	B6:text/part0020.html
+CR-01	B7 ch7 p52, ch9 p63, ch12 p87, ch17 p128	B7 ch7, ch9, ch12, ch17	B7:OEBPS/Text/part0009.xhtml; B7:OEBPS/Text/part0011.xhtml; B7:OEBPS/Text/part0014.xhtml; B7:OEBPS/Text/part0019.xhtml
+CR-02	B6 ch17 p127	B6 ch17	B6:text/part0019.html
+CR-03	B7 ch8 pp57–58	B7 ch8	B7:OEBPS/Text/part0010.xhtml
+CR-04	B7 ch12 pp87–91	B7 ch12	B7:OEBPS/Text/part0014.xhtml
+CR-05	B7 ch13 pp93–95	B7 ch13	B7:OEBPS/Text/part0015.xhtml
+CR-06	B7 ch13 pp95–98	B7 ch13	B7:OEBPS/Text/part0015.xhtml
+CR-07	B7 ch32 p263	B7 ch32	B7:OEBPS/Text/part0034.xhtml
+ER-01	B8 ch4 p28	B8 ch4	B8:text/part0006.html
+ER-02	B8 ch7 p45, ch13 p88, ch16 p103	B8 ch7, ch13, ch16	B8:text/part0009.html; B8:text/part0015.html; B8:text/part0018.html
+ER-03	B8 ch9 pp53–57	B8 ch9	B8:text/part0011.html
+ER-04	B8 ch11 pp68–73	B8 ch11	B8:text/part0013.html
+ER-05	B8 ch12 pp74–81	B8 ch12	B8:text/part0014.html
+ER-06	B8 ch21 p144; ch34 pp214–217; ch40–42 pp249–260	B8 ch21, ch34, ch40–42	B8:text/part0023.html; B8:text/part0036.html; B8:text/part0042.html; B8:text/part0043.html; B8:text/part0044.html
+LY-01	R ch1 pp6–8; ch2 pp10–11	R ch1–2	R:OEBPS/part0005.xhtml; R:OEBPS/part0006.xhtml
+LY-02	R ch4 p21, ch8 p42	R ch4, ch8	R:OEBPS/part0008.xhtml; R:OEBPS/part0012.xhtml
+LY-03	R ch6 p32, ch7 p39, ch9 p49	R ch6–7, ch9	R:OEBPS/part0010.xhtml; R:OEBPS/part0011.xhtml; R:OEBPS/part0013.xhtml
+LY-04	R ch10 pp54–56	R ch10	R:OEBPS/part0014.xhtml
+LY-05	R ch10 pp57–61; ch13 pp75–76, ch15 pp87–90	R ch10, ch13, ch15	R:OEBPS/part0014.xhtml; R:OEBPS/part0017.xhtml; R:OEBPS/part0019.xhtml
+CA-01	WC ch3 part0007; ch6 part0010; ch8 part0012	WC ch3, ch6, ch8	WC:OEBPS/Text/part0007.xhtml; WC:OEBPS/Text/part0010.xhtml; WC:OEBPS/Text/part0012.xhtml
+CA-02	WC ch7 part0011; ch8 part0012	WC ch7–8	WC:OEBPS/Text/part0011.xhtml; WC:OEBPS/Text/part0012.xhtml
+CA-03	WC ch7 part0011, ch9 part0013	WC ch7, ch9	WC:OEBPS/Text/part0011.xhtml; WC:OEBPS/Text/part0013.xhtml
+CA-04	WC ch5 part0009, ch6 part0010, ch10 part0014	WC ch5–6, ch10	WC:OEBPS/Text/part0009.xhtml; WC:OEBPS/Text/part0010.xhtml; WC:OEBPS/Text/part0014.xhtml
+CA-05	WC ch1 part0005, ch3 part0007, ch22 part0026	WC ch1, ch3, ch22	WC:OEBPS/Text/part0005.xhtml; WC:OEBPS/Text/part0007.xhtml; WC:OEBPS/Text/part0026.xhtml
+CA-06	WM ch3 pp22–25, ch6 p44, ch1 pp8–14	WM ch1, ch3, ch6	WM:text/part0005.html; WM:text/part0007.html; WM:text/part0010.html
+W-01	B1 ch1 pp15–16; B4 ch1 p450; B5 ch1 p10	B1 ch1; B4 ch1; B5 ch1	B1:text/part0005.html; B4:text/part0005.html; B5:text/part0005.html
+W-02	B1 ch1 p15, ch3 p24; B4 ch15 p547	B1 ch1, ch3; B4 ch15	B1:text/part0005.html; B1:text/part0007.html; B4:text/part0019.html
+W-03	B4 ch1 p450, ch4 p469; B5 ch1 p10	B4 ch1, ch4; B5 ch1	B4:text/part0005.html; B4:text/part0008.html; B5:text/part0005.html
+W-04	B8 ch1 p12; WC ch6 part0010	B8 ch1; WC ch6	B8:text/part0003.html; WC:OEBPS/Text/part0010.xhtml
+W-05	R ch3 pp15–16	R ch3	R:OEBPS/part0007.xhtml
+W-06	B1 ch13 p95; B4 ch15 pp552–553; B8 ch34 p215	B1 ch13; B4 ch15; B8 ch34	B1:text/part0017.html; B4:text/part0019.html; B8:text/part0036.html
+W-07	B7 ch1 pp10–14	B7 ch1	B7:OEBPS/Text/part0003.xhtml
+W-08	B8 ch3 p24	B8 ch3	B8:text/part0005.html
+W-09	B1 ch13 pp95–97; B6 ch17 pp126–127	B1 ch13; B6 ch17	B1:text/part0017.html; B6:text/part0019.html
+W-10	B3 ch20 pp430–431; B7 ch1 pp6–14; R ch10 pp54–56	B3 ch20; B7 ch1; R ch10	B3:text/part0024.html; B7:OEBPS/Text/part0003.xhtml; R:OEBPS/part0014.xhtml
+W-11	B1 ch1 pp12–13; B2 ch10 p233; B4 ch1 p447; B5 ch20 pp148–149	B1 ch1; B2 ch10; B4 ch1; B5 ch20	B1:text/part0005.html; B2:text/part0014.html; B4:text/part0005.html; B5:text/part0024.html
+W-12	B4 ch12 pp520–523, ch22 pp602–609	B4 ch12, ch22	B4:text/part0016.html; B4:text/part0026.html
+W-13	B1 ch3 pp25–27; B7 ch1 p14, ch2 p16; B6 ch18 pp132–134; WC ch6 part0010	B1 ch3; B7 ch1–2; B6 ch18; WC ch6	B1:text/part0007.html; B7:OEBPS/Text/part0003.xhtml; B7:OEBPS/Text/part0004.xhtml; B6:text/part0020.html; WC:OEBPS/Text/part0010.xhtml
+W-14	B1 ch15 p110 and epilogue p152, B4 ch22 pp605–609, R ch6 p32	B1 ch15, epilogue; B4 ch22; R ch6	B1:text/part0019.html; B1:text/part0026.html; B4:text/part0026.html; R:OEBPS/part0010.xhtml
+W-15	B3 ch16 pp401–406; B7 ch12 pp87–91; B8 ch11 pp68–73; R ch9–10 pp49–56	B3 ch16; B7 ch12; B8 ch11; R ch9–10	B3:text/part0020.html; B7:OEBPS/Text/part0014.xhtml; B8:text/part0013.html; R:OEBPS/part0013.xhtml; R:OEBPS/part0014.xhtml
+W-16	WM ch1 pp8–14; WC ch5 part0009	WM ch1; WC ch5	WM:text/part0005.html; WC:OEBPS/Text/part0009.xhtml
+W-17	B1 ch2 p17; B3 ch2 p299; B2 ch10–11 pp231–245	B1 ch2; B3 ch2; B2 ch10–11	B1:text/part0006.html; B3:text/part0006.html; B2:text/part0014.html; B2:text/part0015.html
+W-18	B4 ch1 p450; B5 ch1 p10; B1 ch1 p12	B4 ch1; B5 ch1; B1 ch1	B4:text/part0005.html; B5:text/part0005.html; B1:text/part0005.html

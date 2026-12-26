@@ -1,9 +1,9 @@
 # Kate Harper — primary-source design profile
-Status: source-checked core evidence v0.4; unresolved details listed explicitly. Artwork and artistic interpretations remain separate.
+Status: source-checked core evidence v0.7; unresolved details listed explicitly. Artwork and artistic interpretations remain separate.
 Primary works: B1 The Alien’s Prize; B2 The Alien’s Mate.
 
 ## Age
-In her twenties as one of the group described in B1 p12 (A-01). Mid-to-late twenties is the project default within that range if no narrower age is found.
+In her twenties as one of the group described in B1 ch1 (A-01). Mid-to-late twenties is the project default within that range if no narrower age is found.
 
 ## Physical characterization
 Long brown/dark hair, green eyes, soft curvy body; size 14 on Earth, not a measurement; delicate features. Moles/freckles scattered over her body, exact map unknown. Pregnancy is explicit for B2 Trials. (K-01–04)
@@ -12,7 +12,7 @@ Long brown/dark hair, green eyes, soft curvy body; size 14 on Earth, not a measu
 Practical and observant; concern for Vaxa’an and their unborn child. Captive at Pit in B1, later partner of Prime Leader. The selected moment takes place before the Trials' violence, not the epilogue.
 
 ## Selected portrait moment
-B2 ch10 pp233–235, raised dais inside Golden City mountain amphitheater. Bronze dress with waist let out; many spectators, floating blue light, Vaxa’an about to be challenged. (K-04–05)
+B2 ch10, raised dais inside Golden City mountain amphitheater. Bronze dress with waist let out; many spectators, floating blue light, Vaxa’an about to be challenged. (K-04–05)
 
 ## Unresolved / conflict / adaptation notes
 Exact hair texture, eye shade, face geometry, dress cut, footwear at arena, pregnancy measurements and freckles map not established. Peach is B1; midnight blue is after Trials. (K-03, K-06)

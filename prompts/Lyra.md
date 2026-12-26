@@ -1,5 +1,5 @@
-# Lyra Kye — source-checked portrait specification
-Selected source instant: R ch10 pp54–56: sheltered on cushions in sunken living room, rain streaming down domed windows, fire pit and wine, evening. White thin summer tunic above knees is verified Ch6; Ch9 stains and Ch10 continuity are noted but exact stain state unresolved.
+# Lyra Kye — source-checked portrait specification (v0.7)
+Selected source instant: R ch10: sheltered on cushions in sunken living room, rain streaming down domed windows, fire pit and wine, evening. White thin summer tunic above knees is verified Ch6; Ch9 stains and Ch10 continuity are noted but exact stain state unresolved.
 
 Evidence IDs: LY-01, LY-02, LY-03, LY-04, LY-05, A-06. Review [profile](../characters/Lyra/PROFILE.md) and [evidence register](../sources/CANON_EVIDENCE.md) before rendering.
 

@@ -1,7 +1,7 @@
-# Mature narrative context and adaptation scope — v0.6
+# Mature narrative context and adaptation scope — v0.7
 
 ## Canon preservation
-The complete adult-romance source texts, including their graphic passages, are retained unaltered in the eight locked binaries. The source files are supreme canon, including details not restated in project notes. The [original source index](../sources/INDEX.md) links directly to every preserved edition; the [chapter map](../sources/CHAPTER_MAP.md) indexes every numbered chapter and epilogue. The [source integrity verification](../sources/INTEGRITY.md) establishes that the source bytes have not changed.
+The complete adult-romance source texts, including their graphic passages, are retained unaltered in the eleven locked EPUB binaries. The source files are supreme canon, including details not restated in project notes. The [original source index](../sources/INDEX.md) links directly to every preserved edition; the [chapter map](../sources/CHAPTER_MAP.md) indexes every numbered chapter and epilogue. The [source integrity verification](../sources/INTEGRITY.md) records the owner’s edition replacement and establishes the exact current source bytes.
 
 This register records mature narrative context relevant to characterization and source fidelity, non-graphically. It is not an erotic-excerpt collection, a transcript of the books, or an exhaustive list of adult events. Consult the full original for any scene not indexed by the selective evidence register. Missing coverage in derivative notes is not a deletion, contradiction, or replacement of source canon.
 

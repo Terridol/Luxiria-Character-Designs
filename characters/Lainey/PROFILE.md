@@ -1,5 +1,5 @@
 # Lainey — primary-source design profile
-Status: source-checked core evidence v0.4; unresolved details listed explicitly. Artwork and artistic interpretations remain separate.
+Status: source-checked core evidence v0.7; unresolved details listed explicitly. Artwork and artistic interpretations remain separate.
 Primary works: B6 The Alien’s Obsession; B4 cross-description.
 
 ## Age
@@ -12,7 +12,7 @@ Thick auburn/red hair down back, fair porcelain skin prone to sunburn, blue eyes
 Grief over Nadine, harsh family history and musical career; intense relationship with Kirov, who redirects their journey without her informed agreement. (LA-03, LA-05)
 
 ## Selected portrait moment
-B6 ch18 pp133–134: aboard hovercraft to Troxva, travel sacks visible, cobalt traditional dress with bilateral mid-thigh slits; shock and anger at destination revelation. Cloth light, airy and silk-like. (LA-04–05)
+B6 ch18: aboard hovercraft to Troxva, travel sacks visible, cobalt traditional dress with bilateral mid-thigh slits; shock and anger at destination revelation. Cloth light, airy and silk-like. (LA-04–05)
 
 ## Unresolved / conflict / adaptation notes
 No specific heel, jewelry, eye makeup, exact strap hardware, height or numerical body type established. Similar dress fasteners are described in adjacent garment, so optional shape inference only.

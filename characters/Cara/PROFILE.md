@@ -1,5 +1,5 @@
 # Cara Call — primary-source design profile
-Status: source-checked core evidence v0.4; unresolved details listed explicitly. Artwork and artistic interpretations remain separate.
+Status: source-checked core evidence v0.7; unresolved details listed explicitly. Artwork and artistic interpretations remain separate.
 Primary works: Wicked Captor and Wicked Mate (Warrior of Rozun).
 
 ## Age

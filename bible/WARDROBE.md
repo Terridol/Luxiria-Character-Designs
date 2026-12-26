@@ -1,4 +1,4 @@
-# Wardrobe bible — source-checked v0.4
+# Wardrobe bible — source-checked v0.7
 Evidence IDs link to [canon evidence](../sources/CANON_EVIDENCE.md). This is a scene-specific matrix, not a single universal dress template.
 
 | Character / wearer | Moment | Verified garment and condition | Evidence |

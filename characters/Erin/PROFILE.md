@@ -1,5 +1,5 @@
 # Erin — primary-source design profile
-Status: source-checked core evidence v0.4; unresolved details listed explicitly. Artwork and artistic interpretations remain separate.
+Status: source-checked core evidence v0.7; unresolved details listed explicitly. Artwork and artistic interpretations remain separate.
 Primary works: B8 The Alien’s Claim; B7 shared events.
 
 ## Age
@@ -12,7 +12,7 @@ Very short grown woman, exact canonical phrase “barely five-foot frame” (ER-
 Level-headed caregiver, forced into Jaxor’s mountain base; helps him following flood and kekevir injury; compassion and practical urgency rather than passive captivity. (ER-04–06)
 
 ## Selected portrait moment
-B8 ch12 p80: hurrying across flooded base carrying dry replacement tunics sheltered beneath own soaked tunic, to make bandages for Jaxor. Wet tangled hair; earlier foot wound (ER-03–05).
+B8 ch12: hurrying across flooded base carrying dry replacement tunics sheltered beneath own soaked tunic, to make bandages for Jaxor. Wet tangled hair; earlier foot wound (ER-03–05).
 
 ## Unresolved / conflict / adaptation notes
 No exact 4’11” verified, no youthful/childlike proportions; user preference for below five feet is an interpretation aligned with short appearance. Own garment color, neckline, precise hem unknown; later clothing not interchangeable.

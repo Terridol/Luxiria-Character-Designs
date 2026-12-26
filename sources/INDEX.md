@@ -1,25 +1,27 @@
-# Original source library — authoritative editions
+# Original source library — current authoritative editions
 
-The files below are the immutable source of truth for this project. They contain the entire supplied texts, including erotic and adult material, illustrations, front matter and back matter where present. They are not abridged project adaptations. No sourcebook may be edited, renamed, replaced or deleted. See [integrity verification](INTEGRITY.md), [SHA-256 manifest](SHA256SUMS) and [Git blob baseline](BASELINE.tsv).
+The user replaced the prior seven PDFs with ten EPUBs in commit `68c6d0efac0a7d893a32ac850281c1217086b5eb`. Wicked Captor remained byte-identical. The eleven current EPUB binaries are now the immutable source of truth. Do not edit, rename, remove or replace them. The complete texts, including mature material, remain in the originals. See [integrity verification](INTEGRITY.md) and [chapter map](CHAPTER_MAP.md).
 
-| Source ID | Original file | Works and narrative locators | Full physical edition |
-|---|---|---|---|
-| B1–B4 | [Warriors of Luxiria Boxed Set Books 1–4](../Sourcebooks/_OceanofPDF.com_Warriors_of_Luxiria_Boxed_Set_Books_1-4_-_Zoey_Draven.pdf) | Prize pp11–156; Mate pp160–291; Lover pp294–443; Touch pp446–620 | 627 PDF pages |
-| B5 | [The Alien’s Dream](../Sourcebooks/_OceanofPDF.com_The_Aliens_Dream_-_Zoey_Draven.pdf) | pp7–169 | 174 PDF pages |
-| B6 | [The Alien’s Obsession](../Sourcebooks/_OceanofPDF.com_The_Aliens_Obsession_-_Zoey_Draven.pdf) | pp7–225 | 230 PDF pages |
-| B7 | [The Alien’s Seduction](../Sourcebooks/_OceanofPDF.com_The_Aliens_Seduction_-_Zoey_Draven.pdf) | pp6–286 | 290 PDF pages |
-| B8 | [The Alien’s Claim](../Sourcebooks/_OceanofPDF.com_The_Aliens_Claim_-_Zoey_Draven.pdf) | pp7–328 | 332 PDF pages |
-| R | [Rescued by the Luxirian](../Sourcebooks/_OceanofPDF.com_Rescued_By_the_Luxirian_-_Zoey_Draven.pdf) | pp6–111 | 118 PDF pages |
-| WC | [Wicked Captor](../Sourcebooks/_OceanofPDF.com_Wicked_Captor_-_Zoey_Draven.epub) | OEBPS/Text/part0005.xhtml–part0027.xhtml | EPUB; 22 chapters and epilogue |
-| WM | [Wicked Mate](../Sourcebooks/_OceanofPDF.com_Wicked_Mate_-_Zoey_Draven.pdf) | pp8–145 | 149 PDF pages |
+| ID | Original EPUB | Numbered chapters | Endings |
+|---|---|---:|---|
+| B1 | [The Alien’s Prize](../Sourcebooks/_OceanofPDF.com_The_Aliens_Prize_-_Zoey_Draven.epub) | 21 | Epilogue |
+| B2 | [The Alien’s Mate](../Sourcebooks/_OceanofPDF.com_The_Aliens_Mate_-_Zoey_Draven.epub) | 17 | Epilogue |
+| B3 | [The Alien’s Lover](../Sourcebooks/_OceanofPDF.com_The_Aliens_Lover_-_Zoey_Draven.epub) | 20 | Epilogue |
+| B4 | [The Alien’s Touch](../Sourcebooks/_OceanofPDF.com_The_Aliens_Touch_-_Zoey_Draven.epub) | 23 | Epilogue |
+| B5 | [The Alien’s Dream](../Sourcebooks/_OceanofPDF.com_The_Aliens_Dream_-_Zoey_Draven.epub) | 22 | Epilogue |
+| B6 | [The Alien’s Obsession](../Sourcebooks/_OceanofPDF.com_The_Aliens_Obsession_-_Zoey_Draven.epub) | 30 | Epilogue |
+| B7 | [The Alien’s Seduction](../Sourcebooks/_OceanofPDF.com_The_Aliens_Seduction_-_Zoey_Draven.epub) | 34 | Epilogue |
+| B8 | [The Alien’s Claim](../Sourcebooks/_OceanofPDF.com_The_Aliens_Claim_-_Zoey_Draven.epub) | 52 | Epilogue |
+| R | [Rescued by the Luxirian](../Sourcebooks/_OceanofPDF.com_Rescued_By_the_Luxirian_-_Zoey_Draven.epub) | 16 | Epilogue + bonus epilogue |
+| WC | [Wicked Captor](../Sourcebooks/_OceanofPDF.com_Wicked_Captor_-_Zoey_Draven.epub) | 22 | Epilogue |
+| WM | [Wicked Mate](../Sourcebooks/_OceanofPDF.com_Wicked_Mate_-_Zoey_Draven.epub) | 18 | Epilogue |
 
-Totals: eight immutable binaries, eleven narrative works, seven PDFs with 1,920 physical pages, 275 numbered chapters and eleven epilogues. Chapter ranges exclude front/back matter only in the index; **nothing is removed from the original editions**.
+**Totals:** 11 EPUBs, 11 narrative works, 275 numbered chapters, 11 regular epilogues and one bonus epilogue. All archive CRCs and spine members were checked.
 
-## How to consult canon
-1. Identify the work and precise chapter using the [chapter map](CHAPTER_MAP.md); PDF locators are 1-based physical pages, not printed pagination.
-2. Open the original and read the relevant passage in context. The [evidence register](CANON_EVIDENCE.md) is a selective, source-checked index of design-relevant facts, not an exhaustive event-by-event catalog.
-3. Check [narrative context and adaptation scope](../research/NARRATIVE_CONTEXT.md) and the relevant character profile. Relevant adult themes, relationships, consent or coercion, illness, pregnancy, captivity and other narrative circumstances must not be contradicted or recast.
-4. Document the selected moment and any unresolved or unrepresented detail. A derivative specification is not the source; it must not be represented as a complete portrayal of a passage when it selects only part of it. Explicit text remains in the original; new documentation uses source-located, non-graphic narrative descriptions.
-5. If the source is unavailable or an assertion cannot be verified, record that uncertainty instead of inventing evidence.
+## Use the source
+1. Find the work and chapter in the [chapter map](CHAPTER_MAP.md).
+2. Read the source in context; consult the [evidence register](CANON_EVIDENCE.md) and [historic locator crosswalk](EVIDENCE_LOCATORS.tsv).
+3. Check [narrative context](../research/NARRATIVE_CONTEXT.md) and the relevant profile. Keep explicit canon separate from artistic decisions and unknowns.
+4. Preserve the complete originals; design documentation is selective and does not replace the books.
 
-The entire library was checked against all 11 reachable pre-review commit trees and the independently calculated SHA-256 manifest on 2026-12-24. The originals remain the authority regardless of what a portrait or summary depicts.
+Historical baseline: [v0.6 source index](https://github.com/Terridol/Luxiria-Character-Designs/blob/7668725af28760e73041b7aca6ebc573a0b40a2f/sources/INDEX.md).

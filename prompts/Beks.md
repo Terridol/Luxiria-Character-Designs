@@ -1,5 +1,5 @@
-# Beks Bridgett — source-checked portrait specification
-Selected source instant: B3 ch16 p402: black vine forest on Jalun, after she tears the shirt hem to absorb fluid from clay-like creature. Handmade shoes and Lihvan’s dagger. Earlier borrowed tunic is knee-length with elbow sleeves, but current color/fit continuity not established.
+# Beks Bridgett — source-checked portrait specification (v0.7)
+Selected source instant: B3 ch16: black vine forest on Jalun, after she tears the shirt hem to absorb fluid from clay-like creature. Handmade shoes and Lihvan’s dagger. Earlier borrowed tunic is knee-length with elbow sleeves, but current color/fit continuity not established.
 
 Evidence IDs: BK-01, BK-02, BK-03, BK-05. Review [profile](../characters/Beks/PROFILE.md) and [evidence register](../sources/CANON_EVIDENCE.md) before rendering.
 

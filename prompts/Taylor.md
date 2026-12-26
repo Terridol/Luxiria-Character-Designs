@@ -1,5 +1,5 @@
-# Taylor Glass — source-checked portrait specification
-Selected source instant: B5 ch20 pp147–148: four border guards restrain Vikan’s wrists with black chains, she protests. Guard gray suede trousers, gold sheaths, curved blades; cliff-side outpost. Earlier thin mid-thigh tunic Ch7, exact arrest garment unverified.
+# Taylor Glass — source-checked portrait specification (v0.7)
+Selected source instant: B5 ch20: four border guards restrain Vikan’s wrists with black chains, she protests. Guard gray suede trousers, gold sheaths, curved blades; cliff-side outpost. Earlier thin mid-thigh tunic Ch7, exact arrest garment unverified.
 
 Evidence IDs: T-01, T-02, T-03, T-05, A-03. Review [profile](../characters/Taylor/PROFILE.md) and [evidence register](../sources/CANON_EVIDENCE.md) before rendering.
 

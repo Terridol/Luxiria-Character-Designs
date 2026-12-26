@@ -1,5 +1,7 @@
 # Primary sourcebook audit — 2026-12-24 (v0.4)
 
+Historical design audit of the prior editions. See [current EPUB edition re-audit](EDITION_REAUDIT.md) and [locator crosswalk](../sources/EVIDENCE_LOCATORS.tsv) for current citations. The old page numbers below are retained as historical provenance, not current EPUB locations.
+
 ## Scope and result
 The eight project-supplied binaries were reopened, SHA-256 verified against the existing manifest, and their complete textual contents extracted read-only. Seven PDFs contain 1,920 physical pages in total; the EPUB contains 22 numbered narrative chapters plus its epilogue. The corpus contains eleven narrative works (eight numbered Warriors books, Rescued, and two Warrior of Rozun novels). All 275 numbered chapter openings and eleven epilogues were indexed. This is a corpus-wide **design canon audit**, not a claim that every paragraph was manually annotated or an exhaustive inventory of every narrative event. Text-wide searches for age, appearance, garments, species, setting, and scene continuity were followed by contextual checks of selected source passages. No prior-chat quotation was accepted as primary evidence without reopening the originals.
 

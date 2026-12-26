@@ -1,5 +1,5 @@
-# Lainey — source-checked portrait specification
-Selected source instant: B6 ch18 pp133–134: aboard hovercraft to Troxva, travel sacks visible, cobalt traditional dress with bilateral mid-thigh slits; shock and anger at destination revelation. Cloth light, airy and silk-like. (LA-04–05)
+# Lainey — source-checked portrait specification (v0.7)
+Selected source instant: B6 ch18: aboard hovercraft to Troxva, travel sacks visible, cobalt traditional dress with bilateral mid-thigh slits; shock and anger at destination revelation. Cloth light, airy and silk-like. (LA-04–05)
 
 Evidence IDs: LA-01, LA-02, LA-04, LA-05, A-02. Review [profile](../characters/Lainey/PROFILE.md) and [evidence register](../sources/CANON_EVIDENCE.md) before rendering.
 

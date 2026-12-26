@@ -1,5 +1,5 @@
-# Crystal Lee — source-checked portrait specification
-Selected source instant: B7 ch13 p94: after morning redressing, thin soaked own tunic beneath Cruxan’s thick durable black long-sleeved wet shirt. Light rain following violent night, mossy rock overhang, fatigue and cold. (CR-03–05)
+# Crystal Lee — source-checked portrait specification (v0.7)
+Selected source instant: B7 ch13: after morning redressing, thin soaked own tunic beneath Cruxan’s thick durable black long-sleeved wet shirt. Light rain following violent night, mossy rock overhang, fatigue and cold. (CR-03–05)
 
 Evidence IDs: CR-01, CR-02, CR-03, CR-04, CR-05, CR-06, A-02. Review [profile](../characters/Crystal/PROFILE.md) and [evidence register](../sources/CANON_EVIDENCE.md) before rendering.
 
