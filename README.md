@@ -7,6 +7,7 @@ Canon-grounded visual design documentation for Warriors of Luxiria and related w
 - [Current edition re-audit](research/EDITION_REAUDIT.md): eleven EPUBs / eleven narrative works; [historical design audit](research/SOURCEBOOK_AUDIT.md).
 - [Canon evidence register](sources/CANON_EVIDENCE.md): primary evidence IDs and precise locators.
 - [Chapter map](sources/CHAPTER_MAP.md): 275 chapters, eleven regular epilogues and one bonus epilogue.
+- [Ten-woman casting and ethnicity register](bible/CASTING.md): the nine heroines plus Bianca; canon complexion evidence and proposed ancestry.
 - [Nine heroine visual design sheets and lineup](bible/HEROINES.md): face, hair, eyes, physique, outfit, scene and reference checks.
 - [Supplemental visual evidence](sources/VISUAL_EVIDENCE.md): 12 source-located design records.
 - [Master design bible](bible/MASTER.md) and [wardrobe bible](bible/WARDROBE.md).
@@ -15,7 +16,7 @@ Canon-grounded visual design documentation for Warriors of Luxiria and related w
 - [Verification status](research/STATUS.md): completed and unresolved work.
 
 ## Character profiles
-[Kate](characters/Kate/PROFILE.md) · [Beks](characters/Beks/PROFILE.md) · [Cecelia](characters/Cecelia/PROFILE.md) · [Taylor](characters/Taylor/PROFILE.md) · [Lainey](characters/Lainey/PROFILE.md) · [Crystal](characters/Crystal/PROFILE.md) · [Erin](characters/Erin/PROFILE.md) · [Lyra](characters/Lyra/PROFILE.md) · [Cara](characters/Cara/PROFILE.md).
+[Kate](characters/Kate/PROFILE.md) · [Beks](characters/Beks/PROFILE.md) · [Cecelia](characters/Cecelia/PROFILE.md) · [Taylor](characters/Taylor/PROFILE.md) · [Lainey](characters/Lainey/PROFILE.md) · [Crystal](characters/Crystal/PROFILE.md) · [Erin](characters/Erin/PROFILE.md) · [Lyra](characters/Lyra/PROFILE.md) · [Cara](characters/Cara/PROFILE.md) · [Bianca (supporting character)](characters/Bianca/PROFILE.md).
 
 ## Repository map
 - Sourcebooks/ — immutable, supreme primary source; never altered.
