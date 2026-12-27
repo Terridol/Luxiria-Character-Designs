@@ -1,30 +1,49 @@
-# Human women: ethnicity, complexion and casting register — v0.9
+# Human women: source-only ethnicity audit and weighted casting — v0.10
 
-## Authority and scope
+## Source authority and method
 
-The ten-woman design roster includes the nine existing heroine designs and Bianca, a supporting human captive who returns to her family on Earth. B1 ch1 (A-01) explicitly describes the captive women as differing in ethnicity and body type. It does not identify those ethnicities individually, or establish that every individual has a distinct ethnicity. The source explicitly supports an ethnically varied captive group; an all-white design is not an appropriate default.
+All eleven current repository EPUBs were retrieved read-only, decoded, tested for archive integrity, and SHA-256 compared with `sources/SHA256SUMS` (11/11 matches). A targeted full-text sweep examined explicit racial/ethnic labels, ancestry and family-origin language, complexion descriptors, and Bianca's name occurrences. Previous artwork and casting decisions were excluded from evidence. This is a targeted audit, not a guarantee that every indirect reference has been found.
 
-Race/ethnicity and complexion are separate fields: pale skin, tan skin, eye color, hair color, nationality and surnames are not proof of ancestry. The following casting choices are proposed visual interpretations, not source-established race or ethnicity. They may be revised by the owner; do not override explicit physical features or use stereotyped anatomy. No image is approved or changed here.
+**Group-level canon:** B1 ch1, `text/part0005.html` — Kate explicitly observes that the captive women have different ethnicities and body types (A-01). This supports ethnically diverse casting but does not name any woman's race, does not imply everyone belongs to a different racial category, and does not establish the ancestry of Lyra or Cara in the separate narratives.
 
-## Individual casting register
+## Weighted system
 
-| Woman | Source-supported complexion / evidence | Explicit individual ethnicity identified? | Proposed visual casting (not canon) |
-|---|---|---|---|
-| Kate Harper | Exact complexion unspecified; brown hair, green eyes (K-01, VD-01) | No | White / European heritage; light-to-medium complexion, green eyes |
-| Beks Bridgett | Pale flesh; blonde versus brunette conflict (BK-01, BK-02) | No | White / European heritage; pale complexion |
-| Cecelia | Pale, including illness-related pallor; gray eyes (CE-02, VD-03) | No | White / European heritage; distinguish baseline from illness |
-| Taylor Glass | Pale skin, black hair, green eyes (T-01, VD-04) | No | Mixed East Asian and European heritage; pale complexion and green eyes |
-| Lainey | Fair/pale skin, dark cheek/nose dots, auburn-red hair (LA-01, VD-05) | No | White / European heritage; preserve complexion and markings |
-| Crystal Lee | Pale skin/cheeks, golden hair, green/gold eyes (CR-01, VD-07) | No | White / European heritage; pale complexion |
-| Erin | Tan complexion, dark hair and dark gold-flecked eyes (ER-02, VD-09) | No | Latina of mixed Indigenous American and European ancestry; tan complexion |
-| Lyra Kye | Warm complexion, hazel eyes, brown hair with red reflections (LY-01, VD-10) | No | South Asian heritage; warm medium-brown complexion, hazel eyes |
-| Cara Call | Pale skin, golden hair, brown eyes (CA-01, VD-11) | No | White / European heritage; pale complexion |
-| [Bianca](../characters/Bianca/PROFILE.md) | Complexion not identified; later books call her brunette/dark-haired, earlier blonde (BI-01–02) | No | Black woman of African descent; deep brown complexion and dark brown hair |
+Two scores are maintained so physical appearance is not confused with ancestry.
 
-The first nine complexion entries are drawn from the current EPUB-based evidence register and visual sheets. The Bianca hair conflict and family context were independently found in the historical project-uploaded PDFs (B4 ch1, B6 ch2, B7 ch1, B8 departure sequence); current EPUB chapter locations follow the chapter map and require direct excerpt verification before upgrading Bianca evidence to current-edition verified. A targeted keyword sweep of all eight project-uploaded files found no explicit individual race labels tied to these characters; this is not proof of absence. No invented national origins or named cultural background are canon.
+### A. Race/ethnicity evidence score (per candidate ancestry)
+- +10: explicit self-identification or narrator identification.
+- +8: explicit ancestry/descent.
+- +5: explicitly identified parent or grandparent ancestry; count related evidence once.
+- +2: explicit cultural/ethnic family affiliation (not mere residence, food preference or name).
+- +0: hair, eye, skin color, surname, citizenship, birthplace, generated art, clothing or stereotypes. These cannot independently identify ethnicity.
+- Contradiction: exclude any proposed ancestry explicitly contradicted by the text.
+
+### B. Source-appearance fit score (per proposed visual casting)
+- +3: matches documented complexion; when complexion is absent, zero.
+- +2: matches documented hair color; +1 instead when a genuinely conflicting hair description requires a selected branch.
+- +2: matches documented eye color; zero when absent.
+- +1: preserves distinctive documented facial pigmentation such as Lainey's cheek/nose marks or Lyra's nose dots.
+- Reject any proposed *appearance* that contradicts an explicit source trait; do not treat entire ethnicities as visually incompatible.
+- The overall roster must satisfy the group-level diverse-ethnicity observation. Where individual ancestry scores tie and visual candidates are equally compatible, a working casting designation can be chosen for group diversity; it is a design tie-break, not a race finding. No numeric score is a probability.
+
+## Results and working casting assignments
+
+All ten women currently score **0 for individually identified ancestry** across candidate racial/ethnic categories. The appearance score below measures fidelity to documented traits, not confidence in the working race assignment. Because no race-specific evidence distinguishes the equally compatible candidates, every proposed racial assignment is explicitly a low-confidence design tie-break from the source constraints alone. This is not authorial canon and does not rely on earlier pictures.
+
+| Woman | Explicit appearance evidence (source chapters) | Ancestry points | Appearance fit points | Working race/heritage casting designation |
+|---|---|---:|---:|---|
+| Kate Harper | Light/pale skin (B1 ch15, B2 ch5); long brown hair, green eyes (K-01, VD-01) | 0 | 7 | White / European heritage |
+| Beks Bridgett | Pale flesh, blonde hair (B3 ch2), brown eyes (B3 ch2–4); later brunette conflict (B7) | 0 | 6 | White / European heritage; B3 blonde branch |
+| Cecelia | Pale shoulders (B4 ch15); illness-related pallor (B4 ch3); brown hair and gray eyes (CE-02, VD-03) | 0 | 7 | West Asian / Middle Eastern heritage, light-complexioned |
+| Taylor Glass | Pale skin, black hair, pink lips (B5 ch2); green eyes (T-01) | 0 | 7 | Mixed East Asian and European heritage |
+| Lainey | Fair skin prone to sunburn (B6 ch3, ch8), auburn/red hair, blue-green eyes, cheek/nose dark dots (B6 ch5, LA-01) | 0 | 8 | White / European heritage |
+| Crystal Lee | Golden hair and pale cheeks (B7 ch12); green/gold irises (B7 ch9) | 0 | 7 | White / European heritage |
+| Erin | Tan flesh and dark hair (B8 ch16); dark eyes with gold flecks (B8 ch13, ER-02) | 0 | 7 | Mixed Indigenous American and European heritage; no national or cultural identity assigned |
+| Lyra Kye | Warm complexion, brown hair, hazel eyes, dark nose dots (R ch2, LY-01) | 0 | 8 | South Asian heritage; warm complexion, precise shade unresolved |
+| Cara Call | Pale skin (WC ch6), golden hair and brown eyes (WC ch3, CA-01) | 0 | 7 | White / European heritage |
+| [Bianca](../characters/Bianca/PROFILE.md) | B4 ch1 blonde; B6 ch2 brunette; B7 ch1 dark-haired. Complexion and eye color not identified (BI-01–02) | 0 | 1 | Black / African descent; deep brown complexion is the working design choice, not a source fact |
+
+**Important limit:** A white, Black, Asian, Indigenous or mixed-heritage person may exhibit a range of these features. The points do not discriminate among compatible racial categories. Were a different compatible set of assignments selected, its scores could be identical. The text establishes diversity, not a unique solution. All assignments remain provisional, unapproved and overridable by future explicit evidence. Ethnicity is not interchangeable with race; broad heritage labels do not establish nationality or culture.
 
 ## Production rules
-- Keep source-established complexions, iris and hair descriptions, face and physique constraints even where ancestry is unresolved.
-- Pending owner approval, label all proposed casting fields as provisional. Do not present them as authorial facts.
-- Bianca belongs to the roster but is not added retroactively to the existing nine-character artwork. Her earlier standalone candidate and the old lineup remain preserved. Future casting-specific references need review before approval.
-- Link every future reference generation to this register. Separate neutral reference, drama-scene costume and timeline variants.
+Use these working casting designations only as explicitly provisional artistic choices. Preserve each source-supported complexion, eye/hair details and identity; no earlier image is proof. Bianca is part of the ten-woman roster but existing artwork is unchanged. Update images only when requested. See [current sources](../sources/INDEX.md), [chapter map](../sources/CHAPTER_MAP.md) and [visual evidence](../sources/VISUAL_EVIDENCE.md).
