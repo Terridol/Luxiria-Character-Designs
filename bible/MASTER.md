@@ -33,3 +33,6 @@ Use contrast between tactile material and advanced integrated systems: stone/mou
 
 ## Wardrobe and generations
 See [wardrobe bible](WARDROBE.md), [scene register](../scenes/INDEX.md), and character profiles. Clothing material, condition, layers and silhouette must track the exact scene. If an explicit element is not established, mark inference or provisional interpretation. A prompt or generated image is derivative, not evidence. Do not falsely certify unavailable details or artwork.
+
+## Heroine design lineup
+See the [nine heroine visual design sheets](HEROINES.md) for source-controlled individual silhouettes, face/hair/eye attributes, scene costumes and proposed visual choices.

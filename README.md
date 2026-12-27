@@ -7,6 +7,8 @@ Canon-grounded visual design documentation for Warriors of Luxiria and related w
 - [Current edition re-audit](research/EDITION_REAUDIT.md): eleven EPUBs / eleven narrative works; [historical design audit](research/SOURCEBOOK_AUDIT.md).
 - [Canon evidence register](sources/CANON_EVIDENCE.md): primary evidence IDs and precise locators.
 - [Chapter map](sources/CHAPTER_MAP.md): 275 chapters, eleven regular epilogues and one bonus epilogue.
+- [Nine heroine visual design sheets and lineup](bible/HEROINES.md): face, hair, eyes, physique, outfit, scene and reference checks.
+- [Supplemental visual evidence](sources/VISUAL_EVIDENCE.md): 12 source-located design records.
 - [Master design bible](bible/MASTER.md) and [wardrobe bible](bible/WARDROBE.md).
 - [Scene register](scenes/INDEX.md): selected dramatic portrait moments.
 - [Artwork audit](artwork/AUDIT.md), [individual visual findings](artwork/VISUAL_REVIEW.md), and [Library byte reconciliation](artwork/LIBRARY_RECONCILIATION.md).
@@ -26,3 +28,5 @@ Canon-grounded visual design documentation for Warriors of Luxiria and related w
 
 ## Status
 v0.7: owner-authorized EPUB edition migration independently verified. All eleven current sourcebooks were retrieved by exact Git blob identity and locked to a new SHA-256 manifest. The chapter map, 78 existing evidence records, profiles, portrait specifications and scene citations are migrated to EPUB chapter references. See [edition re-audit](research/EDITION_REAUDIT.md) for comparison findings and limitations. The prior 89-path artwork audit remains unchanged; owner approvals and full-resolution review remain open.
+
+**v0.8 heroine design expansion:** all eleven current EPUBs reopened for a targeted visual-description sweep; nine detailed character design sheets, lineup and corrected profile/portrait details now available. Proposed features and style remain subject to owner approval.

@@ -13,3 +13,6 @@ The eleven current source EPUBs are verified; the previous PDF-era baseline was 
 | Source enforcement | Current SHA-256 manifest is verified; hard lock remains project policy. Server-side path protection is not established. |
 
 The previous [source audit](SOURCEBOOK_AUDIT.md) and [repository-wide review](REPOSITORY_REVIEW.md) are historical records of the retired editions. The current sourcebook files remain immutable. No sourcebook changes, generated art or new artwork approvals were made in this audit.
+
+## v0.8 heroine visual design pass
+All 11 current EPUBs were retrieved by exact Git blob identity and opened; all 287 indexed narrative units were included in a targeted description search, with contextual verification of 12 supplemental evidence records. Nine individual visual design sheets and shared lineup are added, correcting previously missed appearance descriptors. This is a targeted design sweep, not exhaustive manual paragraph annotation. See [visual evidence](../sources/VISUAL_EVIDENCE.md) and [heroine design bible](../bible/HEROINES.md). No art generated or approved, no sourcebook modifications.

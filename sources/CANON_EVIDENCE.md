@@ -1,5 +1,5 @@
-# Canon evidence register — v0.7
-All 78 existing evidence records are retained and revalidated against their current EPUB editions using chapter-level text comparison with the prior verified sources. Chapters are stable identifiers; see [chapter map](CHAPTER_MAP.md) for exact archive members and [locator crosswalk](EVIDENCE_LOCATORS.tsv) for the former physical PDF citations. E = explicit text; I = contextual inference; U = unresolved; P = project design choice. Summaries are selective paraphrases, not a complete transcription. Mature narrative facts remain canon in the intact editions.
+# Canon evidence register — v0.8
+All 78 existing evidence records are retained and revalidated against their current EPUB editions using chapter-level text comparison with the prior verified sources. Chapters are stable identifiers; see [chapter map](CHAPTER_MAP.md) for exact archive members and [locator crosswalk](EVIDENCE_LOCATORS.tsv) for the former physical PDF citations. E = explicit text; I = contextual inference; U = unresolved; P = project design choice. Summaries are selective paraphrases, not a complete transcription. Mature narrative facts remain canon in the intact editions. The [supplemental visual evidence](VISUAL_EVIDENCE.md) contains 12 additional current-source records and supersedes previous unknown markers where newly located descriptions resolve them.
 
 ## Age and identities
 | ID | Source locator | Evidence and application | Class |
@@ -15,7 +15,7 @@ All 78 existing evidence records are retained and revalidated against their curr
 ## Kate
 | ID | Source locator | Evidence and application | Class |
 |---|---|---|---|
-| K-01 | B1 ch1, ch4; B2 ch4 | Curvier, green eyes, Earth clothing size 14, long brown hair, delicate features. Size is garment sizing, not a body measurement. | E |
+| K-01 | B1 ch1, ch4; B2 ch4 | Curvier, wide green eyes, Earth clothing size 14, long brown hair, delicate features. Size is garment sizing, not a body measurement. | E |
 | K-02 | B1 ch19; B2 ch15 | Moles/freckles described and medically checked on Earth; long dark hair. Do not artificially distribute unverified freckles. | E |
 | K-03 | B1 ch13 | Keriva introduces traditional everyday and formal clothes; Kate selects peach sunrise-like material. Separate garment from B2 Trials. | E |
 | K-04 | B1 epilogue; B2 ch10 | Pregnancy is established and visible at Trials, Keriva lets out waist of bronze dress. Exact quote: “Dressed in the bronze dress”. | E |
@@ -25,8 +25,8 @@ All 78 existing evidence records are retained and revalidated against their curr
 ## Beks
 | ID | Source locator | Evidence and application | Class |
 |---|---|---|---|
-| BK-01 | B3 ch2, ch10 | Small human female, golden/blonde hair, brown eyes, pale flesh; use this for Jalun-era Beks. | E |
-| BK-02 | B3 ch3–4, ch20 | Borrowed oversized tunic reaches knees, sleeves to elbows; full lips, full/rounded silhouette despite small size. | E |
+| BK-01 | B3 ch2, ch10 | Small human female, golden/blonde hair, deep brown eyes, pale flesh; use this for Jalun-era Beks. | E |
+| BK-02 | B3 ch3–4, ch20 | Borrowed oversized tunic reaches knees, sleeves to elbows; soft long hair, full lips, full/rounded silhouette despite small size. | E |
 | BK-03 | B7 ch23–24, ch31 | Later POV repeatedly calls Beks brunette. This explicitly conflicts with BK-01; no reason for change is established. | E/U |
 | BK-04 | B3 ch2 | Rescued from attempted sexual assault; Lihvan offers tunic and rest, her fear/guarded response matters. | E |
 | BK-05 | B3 ch16 | Lihvan infected and feverish; fuel dwindles, Beks wears his handmade shoes, takes dagger into black vine forest, searches for clay-like creature, tears shirt hem to absorb its fluid; predator appears on return. | E |
@@ -36,7 +36,7 @@ All 78 existing evidence records are retained and revalidated against their curr
 | ID | Source locator | Evidence and application | Class |
 |---|---|---|---|
 | CE-01 | B4 ch1 | Cancer history, chemotherapy/remission, weakness, night sweats; damp limp brown hair around shoulders, dark eye bags, sickly sheen and weight loss. Do not depict a permanently unhealthy body in later scenes. | E |
-| CE-02 | B4 ch1, ch3, ch8 | Gray eyes, pale fragile appearance, undernourished compared with Kate, small body, blush in cold. | E |
+| CE-02 | B4 ch1, ch3, ch8 | Sharp gray eyes, delicate jaw, pale fragile appearance, undernourished compared with Kate, small body, blush in cold. | E |
 | CE-03 | B4 ch8, ch13, ch15 | Fur around her during cold journey; weight loss and sharp hip bones in mirror; Levrix wears fur coat, heavily lined dress. Those species/character garments are distinct. | E |
 | CE-04 | B4 ch12 | Thin borrowed tunic initially; sacred pool cleansing, garment removed later. Silver pevilla along cavern walls and moonlight. | E |
 | CE-05 | B4 ch22 | Severe weakness and pain; Rixavox carries her in tunnels, ritual at threshold; cavern humid, silver vines, boulder beside pool, thin tunic present before bonding. | E |
@@ -45,7 +45,7 @@ All 78 existing evidence records are retained and revalidated against their curr
 ## Taylor
 | ID | Source locator | Evidence and application | Class |
 |---|---|---|---|
-| T-01 | B5 ch2, ch5, ch7 | Black/dark hair, pale skin, pink lips, green eyes (not Vikan's gray); physical measurements unspecified. | E |
+| T-01 | B5 ch2, ch5, ch7 | Silky black/dark hair just past slim shoulders, pale skin, pink lips, green eyes (not Vikan's gray); physical measurements unspecified. | E |
 | T-02 | B5 ch11 | Late twenties; history of seeking more than her previous relationship pattern. | E |
 | T-03 | B5 ch7 | Thin mid-thigh tunic; Vikan removes thick tunic for shelter use. This is a cave scene, not verified arrest attire. | E |
 | T-04 | B5 ch18 | Lightweight gauzy celebration dress which is unpinned; distinct later outfit. | E |
@@ -56,7 +56,7 @@ All 78 existing evidence records are retained and revalidated against their curr
 | ID | Source locator | Evidence and application | Class |
 |---|---|---|---|
 | LA-01 | B4 ch1; B6 ch3, ch5 | Thick auburn/red hair down back, fair/porcelain skin prone to sunburn, blue eyes. | E |
-| LA-02 | B6 ch10, ch17 | Blue eyes have green flecks; Crystal is curvier than Lainey (relative, not numeric size). Freckles not confirmed by a literal search of this book. | E/U |
+| LA-02 | B6 ch10, ch17 | Blue eyes have green flecks; Crystal is curvier than Lainey (relative, not numeric size). Small dark dots across cheeks and nose bridge are described in B6 ch5 (VD-05); exact dot map unknown. | E/U |
 | LA-03 | B6 ch4, ch11, ch27 | Grief for Nadine and family/relationship wounds are character context; not a generic angry persona. | E |
 | LA-04 | B6 ch17 | Emerald and cobalt dresses for Lainey, peach and sky blue for Crystal. Airy silk-like material, Grecian comparison, cinched straps and clasps described on adjacent peach dress; Lainey selects cobalt, bilateral slits to mid-thigh. Don't universalize every fastening detail. | E |
 | LA-05 | B6 ch18 | Same deep blue dress in hovercraft; fabric moves in wind, red hair contrast, supplies loaded; she realizes destination is Troxva and objects. | E |
@@ -64,8 +64,8 @@ All 78 existing evidence records are retained and revalidated against their curr
 ## Crystal
 | ID | Source locator | Evidence and application | Class |
 |---|---|---|---|
-| CR-01 | B7 ch7, ch9, ch12, ch17 | Green gaze, golden hair around shoulders, pale cheeks/skin, dried hair curls softly. Exact iris flecks unverified. | E/U |
-| CR-02 | B6 ch17 | Crystal curvier, larger waistline than Lainey; physical measurements and idealized hourglass not established. | E |
+| CR-01 | B7 ch7, ch9, ch12, ch17 | Green irises with golden threads, delicate nose, golden hair around shoulders, pale cheeks/skin, dried hair curls softly (VD-07). | E |
+| CR-02 | B6 ch17 | Crystal curvier, larger waistline than Lainey; Lainey explicitly describes an hourglass figure (VD-08), without numeric measurements or idealized ratio. | E |
 | CR-03 | B7 ch8 | Thick black long-sleeved durable shirt lent by Cruxan over her own tunic. | E |
 | CR-04 | B7 ch12 | Sudden night storm, scant rock overhang, fire threatened, soaked inner and outer tunics, shivering, soaked clothes later removed for warmth; trauma-related hesitation. | E |
 | CR-05 | B7 ch13 | Lighter morning rain; she puts her thin wet tunic back on and also Cruxan's heavy wet shirt as he insists. Outer layer is not optional for this precise post-restoration moment. | E |
@@ -85,7 +85,7 @@ All 78 existing evidence records are retained and revalidated against their curr
 ## Lyra
 | ID | Source locator | Evidence and application | Class |
 |---|---|---|---|
-| LY-01 | R ch1–2 | Red bikini at crash, warm complexion, small dark dots/little freckles across nose, round cheeks, pink plump lips, short legs, wide hips/thick thighs, red toenails; multicolored brown/gold/green eyes. | E |
+| LY-01 | R ch1–2 | Red bikini at crash, warm complexion, small dark dots/little freckles across nose, round cheeks, distinctive brow hairs and curled lashes, pink plump lips, short legs, wide hips/thick thighs, red toenails; multicolored brown/gold/green eyes. | E |
 | LY-02 | R ch4, ch8 | Brown hair glints red in sun, hazel eyes confirmed in self-description. Hair length and exact iris ratio not established. | E/U |
 | LY-03 | R ch6–7, ch9 | Droxan's soft white summer tunic, thin and above knees; later stained with machine grease/oil. | E |
 | LY-04 | R ch10 | Violent rain/wind outside weatherproof domed windows; cushioned sunken living space, wine jug and fire pit, post-meal evening. Her white tunic is a continuity inference from ch9; same tunic type before later removal, exact clean/dirty state unclear. | E/I |
@@ -94,7 +94,7 @@ All 78 existing evidence records are retained and revalidated against their curr
 ## Cara
 | ID | Source locator | Evidence and application | Class |
 |---|---|---|---|
-| CA-01 | WC ch3, ch6, ch8 | Golden hair around shoulders, wide brown eyes, pale skin, small upturned nose, pink lips with upper lip fuller; small human frame, slim limbs, lost muscle from captivity. | E |
+| CA-01 | WC ch3, ch6, ch8 | Golden hair curling around shoulders when freshly washed, wide brown eyes with prominent lashes, pale skin, small upturned nose, pink lips with upper lip fuller; small human frame, slim limbs, lost muscle from captivity. | E |
 | CA-02 | WC ch7–8 | Cara estimates loss of twenty pounds (not an exact measurement); old deep long scar on outer right thigh. Maintain scar on turnaround evidence, even if clothing conceals it. | E |
 | CA-03 | WC ch7, ch9 | Self-made soft rough-edged linen trousers, gray shirt and black cloth bandeau; breathable functional training clothes. | E |
 | CA-04 | WC ch5–6, ch10 | Dim weapons-lined vessel training room; Com-controlled holographic target program, live sparring with Devix. Ch10 exhausted/sweat-soaked shirt, successfully lands a blow, confidence increases. | E |

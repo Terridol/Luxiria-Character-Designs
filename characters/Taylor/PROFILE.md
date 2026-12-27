@@ -1,12 +1,12 @@
 # Taylor Glass — primary-source design profile
-Status: source-checked core evidence v0.7; unresolved details listed explicitly. Artwork and artistic interpretations remain separate.
+Status: source-checked core evidence v0.8; unresolved details listed explicitly. Artwork and artistic interpretations remain separate.
 Primary works: B5 The Alien’s Dream.
 
 ## Age
 Late twenties explicitly described in B5 ch11 (A-03). No numerical claim.
 
 ## Physical characterization
-Black hair, pale skin, pink lips, green eyes. Reserved/kind group member, capable of forceful defense. Height, body shape, hair length and precise complexion not verified. (T-01–02)
+Silky black/dark hair falling just past slim shoulders, pale skin, pink lips, green eyes. Reserved/kind group member, capable of forceful defense. Height, overall body shape and precise complexion not verified; slim small shoulders are confirmed. (T-01–02)
 
 ## Narrative identity
 Vikan’s visions and his relationship history create tension; Taylor ultimately defends him at border detention. (T-05–06)
@@ -19,3 +19,6 @@ Use simple undetailed clothing as continuity interpretation only. Earlier celebr
 
 ## Evidence and artwork
 Core references: T-01, T-02, T-03, T-05, A-03. See [canon evidence register](../../sources/CANON_EVIDENCE.md), [scene register](../../scenes/INDEX.md), [wardrobe bible](../../bible/WARDROBE.md), and [portrait specification](../../prompts/Taylor.md). Original book passages govern in full; explicit details not reproduced here remain in the [locked originals](../../sources/INDEX.md). See [narrative context and adaptation scope](../../research/NARRATIVE_CONTEXT.md) for the distinction between the complete source and the selected portrait. Candidate artwork is cataloged separately in [art register](../../artwork/REGISTER.tsv). No image is certified by this source review.
+
+## Visual design sheet
+See the [expanded visual design](VISUAL_DESIGN.md) for canonical face/silhouette traits, proposed visual direction, separate timeline variants and identity checks. Supplemental evidence: A-03, T-01–06, VD-04.

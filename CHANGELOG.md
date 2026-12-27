@@ -1,4 +1,9 @@
 # Changelog
+## v0.8 — Heroine visual design expansion
+- Reopened all eleven EPUBs for focused visual design evidence; added 12 supplemental records and nine source-grounded visual design sheets.
+- Corrected Beks hair length, Taylor hair/shoulder description, Lainey face marks and natural hair streaks, Crystal gold-threaded irises and hourglass description; expanded details for all nine.
+- Added shared heroine lineup and neutral reference requirements; all proposed artistic choices remain labeled, no sourcebooks or artwork modified.
+
 ## v0.7 — EPUB edition re-audit (2026-12-26)
 - Verified all eleven current EPUBs against Git blobs and independent SHA-256 hashes; archived the previous baseline in Git history.
 - Recompared the complete chapter corpus against the previously audited editions, including both Rescued epilogues. Migrated active evidence and scene locators to EPUB chapter members; retained former physical page references in the crosswalk.
