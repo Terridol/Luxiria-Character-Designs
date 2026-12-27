@@ -16,3 +16,8 @@ Read-only re-examination of all eleven EPUBs at v0.7. These are selected non-gra
 | VD-10 | Lyra | R ch2 | R:OEBPS/part0006.xhtml | Round cheeks, warm complexion, dark dots on nose bridge, plump pink lips, defined brow hairs and curled lashes. No precise makeup or eyebrow shape specified. | LY-01 |
 | VD-11 | Cara | WC ch3, ch8 | WC:OEBPS/Text/part0007.xhtml; WC:OEBPS/Text/part0012.xhtml | Wide brown eyes, conspicuous lashes, slight upturn of small nose, fuller upper lip, golden hair curling around shoulders after washing. | CA-01 |
 | VD-12 | Cara | WM ch3 | WM:text/part0007.html | Golden hair trailing down back in later sequel scene and lashes visible; do not infer exact length increase relative to WC. | CA-06 |
+| VD-13 | Kate | B1 ch15; B2 ch5 | B1:text/part0019.html; B2:text/part0009.html | Light skin contrasted with gold; later explicitly pale skin. Exact shade and ethnicity unresolved. | K-01 |
+| BI-01 | Bianca | B4 ch1 | B4:text/part0005.html | Mid-/late-twenties cohort, married mother; described as blonde. | — |
+| BI-02 | Bianca | B6 ch2; B7 ch1 | B6:text/part0004.html; B7:OEBPS/Text/part0003.xhtml | Brunette and dark-haired descriptions contradict B4. No complexion or ethnicity identified. | BI-01 |
+
+v0.10: all eleven repository EPUBs directly checked against their SHA-256 manifest; these supplemental observations are current-edition verified. See [weighted casting register](../bible/CASTING.md) for score definitions and uncertainty.
