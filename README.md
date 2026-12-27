@@ -7,6 +7,7 @@ Canon-grounded visual design documentation for Warriors of Luxiria and related w
 - [Current edition re-audit](research/EDITION_REAUDIT.md): eleven EPUBs / eleven narrative works; [historical design audit](research/SOURCEBOOK_AUDIT.md).
 - [Canon evidence register](sources/CANON_EVIDENCE.md): primary evidence IDs and precise locators.
 - [Chapter map](sources/CHAPTER_MAP.md): 275 chapters, eleven regular epilogues and one bonus epilogue.
+- [Source-checked body shape and height register](bible/BODY_SCALE.md): individual shape constraints, timeline variants and unconfirmed stature.
 - [Ten-woman casting and ethnicity register](bible/CASTING.md): the nine heroines plus Bianca; canon complexion evidence and proposed ancestry.
 - [Nine heroine visual design sheets and lineup](bible/HEROINES.md): face, hair, eyes, physique, outfit, scene and reference checks.
 - [Supplemental visual evidence](sources/VISUAL_EVIDENCE.md): 12 source-located design records.
