@@ -8,6 +8,8 @@ Each linked sheet separates explicit evidence from provisional face geometry, pa
 
 ## Lineup and production constraints
 
+Use the [source-only body shape and height register](BODY_SCALE.md) to distinguish frame, body mass, shoulder width, waist/hip balance and leg-to-torso proportions. Only Erin's approximate five-foot stature is established; previous numeric labels for others are provisional.
+
 | Character | Distinguishing face / hair | Silhouette | Drama costume / moment |
 |---|---|---|---|
 | [Kate](../characters/Kate/VISUAL_DESIGN.md) | Wide green eyes, long brown hair, fine features | Soft curvy, pregnancy at Trials only | Bronze waist-adjusted dress, B2 ch10 |
