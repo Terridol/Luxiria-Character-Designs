@@ -4,13 +4,13 @@
 
 ## Canon identity
 - **Age:** Twenties cohort (B1 ch1); mid-to-late twenties default within that band.
-- **Face, hair and eyes:** Wide green eyes; fine delicate features; dark eyelashes; natural pink lips. Long brown/dark hair; exact texture and endpoint not specified. Moles/freckles documented but no exact map.
+- **Face, hair and eyes:** Wide green eyes; fine delicate features; dark eyelashes; natural pink lips; light/pale complexion (B1 ch15, B2 ch5; VD-13). Long brown/dark hair; exact texture and endpoint not specified. Moles/freckles documented but no exact map.
 - **Silhouette and body state:** Soft, curvier adult build (Earth size 14 is a clothing size, not a measurement). Visible pregnancy in B2 Trials; separate earlier B1 nonpregnant reference.
 
 ## Proposed design direction (not additional canon)
 Provisional soft oval face, relaxed natural brows, gently rounded cheek contour and medium-dark brown hair swatches. Avoid imposing a sharp fashion-model jaw or a single precise skin tone.
 
-**Color and material direction:** Long brown hair, natural green irises; B2 bronze garment against cool blue amphitheater lamps. Skin tone not pinned to a swatch by the original.
+**Color and material direction:** Long brown hair, natural green irises; B2 bronze garment against cool blue amphitheater lamps. Light/pale complexion is source-established; precise shade is not pinned to a swatch.
 
 ## Drama-era outfit and scene
 B2 ch10: raised dais at the Trials, bronze dress with waist let out to accommodate pregnancy; crowd and cool floating lights. Upright but watchful, concerned about Vaxa’an. Use a modest three-quarter view and leave unverified neckline, sleeves, footwear and jewelry simple.
