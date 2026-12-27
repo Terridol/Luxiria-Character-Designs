@@ -19,7 +19,6 @@ Each linked sheet separates explicit evidence from provisional face geometry, pa
 | [Erin](../characters/Erin/VISUAL_DESIGN.md) | Long dark-brown hair, dark gold-flecked eyes, tan skin | Barely five-foot adult, tapered waist/full hips | Clean-tunic supply run, B8 ch12 |
 | [Lyra](../characters/Lyra/VISUAL_DESIGN.md) | Round cheeks, hazel eyes, nose dots, warm complexion, brown hair red in sunlight | Short legs, full curved silhouette | White summer tunic continuity, indoor storm, R ch10 |
 | [Cara](../characters/Cara/VISUAL_DESIGN.md) | Golden hair around shoulders, wide brown eyes, upturned small nose, fuller upper lip | Small recovering adult, old right-thigh scar | Linen trousers/gray training shirt, WC ch10 |
-
 | [Bianca](../characters/Bianca/PROFILE.md) | Dark hair in later books; earlier blonde conflict | Overall build and height unresolved | Standalone neutral reference; drama costume unresolved |
 
 ## Consistency procedure
