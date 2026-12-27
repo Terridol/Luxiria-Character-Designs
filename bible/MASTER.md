@@ -35,4 +35,4 @@ Use contrast between tactile material and advanced integrated systems: stone/mou
 See [wardrobe bible](WARDROBE.md), [scene register](../scenes/INDEX.md), and character profiles. Clothing material, condition, layers and silhouette must track the exact scene. If an explicit element is not established, mark inference or provisional interpretation. A prompt or generated image is derivative, not evidence. Do not falsely certify unavailable details or artwork.
 
 ## Heroine design lineup
-See the [nine heroine visual design sheets](HEROINES.md) for source-controlled individual silhouettes, face/hair/eye attributes, scene costumes and proposed visual choices.
+See the [heroine and supporting-character design roster](HEROINES.md) for source-controlled individual silhouettes, face/hair/eye attributes, scene costumes and proposed visual choices. The [ten-woman casting and ethnicity register](CASTING.md) distinguishes source-established complexion from provisional ancestry and includes Bianca. B1 ch1 establishes diversity among the captive group (A-01).
