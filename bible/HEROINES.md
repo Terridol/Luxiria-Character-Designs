@@ -1,6 +1,8 @@
 # Heroine visual design bible — v0.8
 
-Nine adult human heroines, distinct in identity, physique, expression and story state. The common treatment is cinematic fantasy illustration with natural proportions, clean rendering, restrained stylization and practical scene composition; avoid homogenizing faces into the same idealized model. Style is a proposed production decision, not book canon. Use [original sources](../sources/INDEX.md), [core evidence](../sources/CANON_EVIDENCE.md), [supplemental visual evidence](../sources/VISUAL_EVIDENCE.md), and [scene register](../scenes/INDEX.md).
+Nine adult human romance heroines plus [Bianca](../characters/Bianca/PROFILE.md), the supporting human captive, form the ten-woman design roster. The existing nine-character lineup remains unchanged. See the [casting and ethnicity register](CASTING.md) for canonical complexion evidence and provisional diverse casting.
+
+The nine romance heroines are distinct in identity, physique, expression and story state. The common treatment is cinematic fantasy illustration with natural proportions, clean rendering, restrained stylization and practical scene composition; avoid homogenizing faces into the same idealized model. Style is a proposed production decision, not book canon. Use [original sources](../sources/INDEX.md), [core evidence](../sources/CANON_EVIDENCE.md), [supplemental visual evidence](../sources/VISUAL_EVIDENCE.md), and [scene register](../scenes/INDEX.md).
 
 Each linked sheet separates explicit evidence from provisional face geometry, palette choices and staging. Do not assign universal height, race/ethnicity, face shape, numeric measurements or makeup where unknown. Unless explicitly specified, age is a mid-to-late twenties visual default for the adult heroine. No artwork is approved by this document.
 
@@ -18,9 +20,11 @@ Each linked sheet separates explicit evidence from provisional face geometry, pa
 | [Lyra](../characters/Lyra/VISUAL_DESIGN.md) | Round cheeks, hazel eyes, nose dots, warm complexion, brown hair red in sunlight | Short legs, full curved silhouette | White summer tunic continuity, indoor storm, R ch10 |
 | [Cara](../characters/Cara/VISUAL_DESIGN.md) | Golden hair around shoulders, wide brown eyes, upturned small nose, fuller upper lip | Small recovering adult, old right-thigh scar | Linen trousers/gray training shirt, WC ch10 |
 
+| [Bianca](../characters/Bianca/PROFILE.md) | Dark hair in later books; earlier blonde conflict | Overall build and height unresolved | Standalone neutral reference; drama costume unresolved |
+
 ## Consistency procedure
 1. Approve each neutral reference set before using it across scenes; anchor identity with the face, iris color, hair and silhouette rather than costume or dramatic lighting.
-2. Build clothed front/side/back turnarounds under shared neutral lighting, with character-specific scale only where canon supports it. Erin is very short; no numerical relative-height ranking for the others. Lyra's short legs are not equivalent to Erin's height. Keep Kate's pregnancy and Cecelia/Cara's recovery states as separate variant sheets.
+2. Build clothed front/side/back turnarounds under shared neutral lighting, with character-specific scale only where canon supports it. Proposed ancestry is tracked separately in the casting register; preserve each source-established complexion. Erin is very short; no numerical relative-height ranking for the others. Lyra's short legs are not equivalent to Erin's height. Keep Kate's pregnancy and Cecelia/Cara's recovery states as separate variant sheets.
 3. Then create the chosen dramatic portrait using the corresponding scene sheet and wardrobe evidence. Keep prior suspect artwork available for comparison only; do not treat it as evidence or approval.
 4. Review every output against the identity checks, the exact scene and unresolved fields. The intact books remain canon for the rest of the scene beyond the chosen instant.
 
